@@ -111,10 +111,13 @@ button,
 	justify-content: center;
 	text-decoration: none;
 }
-button:hover:enabled,
-.button:hover {
-	border-color: var(--gold-text);
-	box-shadow: inset 0 0 0 1px var(--gold-text);
+/* Touch screens keep :hover after a tap, which would mark a choice in the next question. */
+@media (hover: hover) {
+	button:hover:enabled,
+	.button:hover {
+		border-color: var(--gold-text);
+		box-shadow: inset 0 0 0 1px var(--gold-text);
+	}
 }
 .primary {
 	background: var(--red);
@@ -252,7 +255,7 @@ svg {
 	margin-bottom: 0.25rem;
 }
 .headpiece h1 {
-	font-size: clamp(1.5rem, 8vw, 2.25rem);
+	font-size: clamp(1.25rem, 7vw, 2.25rem);
 	margin-bottom: 0.875rem;
 }
 .claim {

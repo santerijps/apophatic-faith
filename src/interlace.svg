@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+	<defs>
+		<g id="c" fill="none" stroke="#c9a24a" stroke-width="2">
+			<circle r="14" stroke-width="2.5"/>
+			<path d="M-20-20Q0-6 20-20Q6 0 20 20Q0 6-20 20Q-6 0-20-20z"/>
+			<path d="M0-7 7 0 0 7-7 0z" fill="#c4262b" stroke="none"/>
+		</g>
+	</defs>
+	<path fill="#161412" d="M0 0h120v120H0z"/>
+	<g transform="translate(20 20)"><use href="#c"/></g>
+	<g transform="translate(20 60)"><use href="#c"/></g>
+	<g transform="translate(20 100)"><use href="#c"/></g>
+	<g transform="translate(60 20)"><use href="#c"/></g>
+	<g transform="translate(60 60)"><use href="#c"/></g>
+	<g transform="translate(60 100)"><use href="#c"/></g>
+	<g transform="translate(100 20)"><use href="#c"/></g>
+	<g transform="translate(100 60)"><use href="#c"/></g>
+	<g transform="translate(100 100)"><use href="#c"/></g>
+</svg>

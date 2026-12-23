@@ -1,0 +1,171 @@
+import { useState } from "preact/hooks";
+import {
+	HERESIES,
+	heresyOfTheDay,
+	searchHeresies,
+	type Heresy,
+} from "./heresies";
+import { Headpiece, Sign } from "./ornament";
+
+function condemnation({ condemned }: Heresy): string {
+	return `${condemned.by}, ${condemned.where}, ${condemned.year}`;
+}
+
+function Unreviewed({ heresy }: { heresy: Heresy }) {
+	return heresy.reviewed ? null : <span class="flag">Unreviewed draft</span>;
+}
+
+export function Home() {
+	const heresy = heresyOfTheDay(new Date());
+	return (
+		<main class="home">
+			<Headpiece>
+				<p class="kicker">Heresy of the day</p>
+				<Unreviewed heresy={heresy} />
+				<h1 tabIndex={-1}>{heresy.name}</h1>
+				<p class="claim">“{heresy.claim}”</p>
+				<h2 class="rubric">Why it is wrong</h2>
+				<p>{heresy.flaw}</p>
+				<h2 class="rubric">When it was condemned</h2>
+				<p>{condemnation(heresy)}</p>
+				<p>
+					<a href={`#/dictionary/${heresy.id}`}>
+						Read the full entry
+					</a>
+				</p>
+			</Headpiece>
+			<section>
+				<h2>Take a quiz</h2>
+				<ul class="kinds">
+					<li>
+						<a href="#/quiz/name">
+							<Sign kind="list" />
+							<span>
+								<b>Name the heresy</b>
+								10 questions, 5 guesses each, with hints
+							</span>
+							<strong>Start</strong>
+						</a>
+					</li>
+				</ul>
+				<p>
+					<a href="#/dictionary">
+						Look up a heresy in the dictionary
+					</a>
+				</p>
+			</section>
+		</main>
+	);
+}
+
+export function Dictionary() {
+	const [query, setQuery] = useState("");
+	const found = searchHeresies(query);
+	return (
+		<main>
+			<h1 tabIndex={-1}>Dictionary of heresies</h1>
+			<p class="muted">
+				What was taught, why the Church rejected it, and when.
+			</p>
+			<label for="search">Search by name or teaching</label>
+			<input
+				id="search"
+				type="search"
+				autocomplete="off"
+				value={query}
+				onInput={(e) => setQuery(e.currentTarget.value)}
+			/>
+			<p class="visually-hidden" role="status">
+				{query && `${found.length} found`}
+			</p>
+			{found.length > 0 ? (
+				<ul class="list columns">
+					{found.map((h) => (
+						<li key={h.id}>
+							<a href={`#/dictionary/${h.id}`}>
+								<b>{h.name}</b>
+								<span>{h.claim}</span>
+								<small>{condemnation(h)}</small>
+							</a>
+						</li>
+					))}
+				</ul>
+			) : (
+				<>
+					<h2>No heresy matches “{query}”</h2>
+					<p>
+						Try a shorter word, or search for the teaching instead,
+						such as “will” or “icons”.
+					</p>
+					<button type="button" onClick={() => setQuery("")}>
+						Clear search
+					</button>
+				</>
+			)}
+		</main>
+	);
+}
+
+export function Entry({ id }: { id: string }) {
+	const heresy = HERESIES.find((h) => h.id === id);
+	if (!heresy) return <NotFound />;
+	const facts = [
+		["Condemned", heresy.condemned.year],
+		["Where", heresy.condemned.where],
+		["By", heresy.condemned.by],
+		["Taught by", heresy.taughtBy],
+		["Opposed by", heresy.opposedBy],
+		["Also called", heresy.aliases.join(", ")],
+	].filter(([, value]) => value);
+	return (
+		<main>
+			<p>
+				<a href="#/dictionary">All heresies</a>
+			</p>
+			<div class="entry">
+				<Headpiece>
+					<Unreviewed heresy={heresy} />
+					<h1 tabIndex={-1}>{heresy.name}</h1>
+					<p class="claim">“{heresy.claim}”</p>
+					<h2 class="rubric">What was taught</h2>
+					<p>{heresy.taught}</p>
+					<h2 class="rubric">Why it was rejected</h2>
+					<p>{heresy.rejected}</p>
+					<h2 class="rubric">What the Church teaches</h2>
+					<p>{heresy.orthodox}</p>
+				</Headpiece>
+				<dl class="facts">
+					{facts.map(([term, value]) => (
+						<div key={term}>
+							<dt>{term}</dt>
+							<dd>{value}</dd>
+						</div>
+					))}
+					<div>
+						<dt>Sources</dt>
+						{heresy.sources.map((source) => (
+							<dd key={source}>{source}</dd>
+						))}
+					</div>
+				</dl>
+			</div>
+		</main>
+	);
+}
+
+export function NotFound() {
+	return (
+		<main class="narrow">
+			<h1 tabIndex={-1}>There is no page here</h1>
+			<p>The link may be mistyped, or the entry may have been renamed.</p>
+			<div class="actions">
+				<a class="button primary" href="#/dictionary">
+					Open the dictionary
+				</a>
+				<a class="button" href="#/">
+					Home
+				</a>
+			</div>
+		</main>
+	);
+}

@@ -1,0 +1,54 @@
+import { expect, test } from "bun:test";
+import {
+	ALL_NAMES,
+	filterNames,
+	HERESIES,
+	heresyOfTheDay,
+	searchHeresies,
+} from "../src/heresies";
+
+test("ids, names and statements are unique", () => {
+	const ids = HERESIES.map((h) => h.id);
+	const statements = HERESIES.flatMap((h) => h.statements);
+	expect(new Set(ids).size).toBe(ids.length);
+	expect(new Set(ALL_NAMES).size).toBe(ALL_NAMES.length);
+	expect(new Set(statements).size).toBe(statements.length);
+});
+
+test("only the last hint gives the name away", () => {
+	for (const h of HERESIES) {
+		for (const hint of h.hints.slice(0, 3))
+			expect(hint).not.toContain(h.name);
+		for (const s of h.statements) expect(s).not.toContain(h.name);
+	}
+});
+
+test("all seven ecumenical councils are covered", () => {
+	const councils = HERESIES.map((h) => h.condemned.by).join();
+	for (const n of [
+		"First",
+		"Second",
+		"Third",
+		"Fourth",
+		"Fifth",
+		"Sixth",
+		"Seventh",
+	]) {
+		expect(councils).toContain(`${n} Ecumenical Council`);
+	}
+});
+
+test("search matches teachings and aliases", () => {
+	expect(searchHeresies("icons").map((h) => h.id)).toContain("iconoclasm");
+	expect(searchHeresies("  MACEDON ").map((h) => h.id)).toEqual([
+		"pneumatomachianism",
+	]);
+	expect(searchHeresies("papyrus")).toEqual([]);
+	expect(filterNames("monophys")).toEqual(["Eutychianism"]);
+});
+
+test("the heresy of the day is stable within a day and changes the next", () => {
+	const morning = heresyOfTheDay(new Date(2026, 11, 23, 0, 1));
+	expect(heresyOfTheDay(new Date(2026, 11, 23, 23, 59))).toBe(morning);
+	expect(heresyOfTheDay(new Date(2026, 11, 24))).not.toBe(morning);
+});

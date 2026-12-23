@@ -1,1 +1,25 @@
-# apophatic-faith
+# Apophatic Faith
+
+Learn what the Orthodox Church teaches by finding what is wrong with the heresies it rejected.
+
+- [Specification](docs/spec.md)
+- [Designs](docs/design/index.html) (open the file in a browser)
+
+## Development
+
+Requires [Bun](https://bun.com) 1.5 or newer.
+
+```bash
+bun install
+bun run dev
+```
+
+Before committing, run `bun fmt`, `bun lint`, `bun check` and `bun test`. Pushes to `main` deploy to
+GitHub Pages.
+
+## Content
+
+All entries and quiz statements are in `src/heresies.ts`. An entry shows an "Unreviewed draft" label
+until its `reviewed` field is set to `true`.
+
+The fonts in `src/fonts` are GFS Didot and Alegreya Sans, under the SIL Open Font License.

@@ -27,3 +27,6 @@ The fonts in `src/fonts` are GFS Didot and Alegreya Sans, under the SIL Open Fon
 The icon in `src/pantocrator.webp` is the sixth-century Christ Pantocrator of St Catherine's Monastery,
 Sinai, cropped from a
 [public-domain photograph on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg).
+
+Quotes are copied word for word from the public-domain _Ante-Nicene Fathers_ and _Nicene and
+Post-Nicene Fathers_ at [CCEL](https://www.ccel.org/fathers.html). An ellipsis marks words left out.

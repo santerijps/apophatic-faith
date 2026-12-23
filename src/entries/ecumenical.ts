@@ -15,6 +15,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If Christ had no human mind, then he never thought, learned or chose as a man, and his obedience was not human obedience. Our minds stay unhealed, and salvation reaches only the flesh.",
 		orthodox:
 			"The Word became fully human. He took a body, a soul and a mind like ours in everything except sin, and he remained fully God.",
+		quote: {
+			text: "For that which He has not assumed He has not healed; but that which is united to His Godhead is also saved.",
+			author: "St Gregory the Theologian",
+			work: "Letter 101, to Cledonius",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "381",
 			where: "Constantinople",
@@ -70,6 +76,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If the Son is a creature, then Christians worship a creature, which is idolatry. God himself has not come to us, and the one who claims to unite us with God stands on our side of the gulf.",
 		orthodox:
 			"The Son is begotten of the Father before all ages, not made. He is of one essence (homoousios) with the Father, and equally eternal.",
+		quote: {
+			text: "For He was made man that we might be made God …",
+			author: "St Athanasius the Great",
+			work: "On the Incarnation 54",
+			volume: "Nicene and Post-Nicene Fathers 2.4",
+		},
 		condemned: {
 			year: "325",
 			where: "Nicaea",
@@ -125,6 +137,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If the human is absorbed by the divine, then union with God destroys what we are. Our own salvation would mean ceasing to be human, and no one of our nature would sit at the right hand of the Father.",
 		orthodox:
 			"Christ is one person in two natures, united without confusion, without change, without division and without separation. He is of one essence with the Father in his divinity, and of one essence with us in his humanity.",
+		quote: {
+			text: "For as God is not changed by the showing of pity, so man is not swallowed up by the dignity.",
+			author: "St Leo the Great",
+			work: "Tome to Flavian (Letter 28)",
+			volume: "Nicene and Post-Nicene Fathers 2.12",
+		},
 		condemned: {
 			year: "451",
 			where: "Chalcedon",
@@ -179,6 +197,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If Christ cannot be depicted, then it seems he was not truly seen and touched, and the Incarnation becomes an idea. Matter could not carry holiness, which also puts relics, the cross and the sacraments in doubt.",
 		orthodox:
 			"Icons of Christ, the Mother of God, the angels and the saints are to be made and venerated. This veneration is not the worship that belongs to God alone, and it passes from the image to the one depicted.",
+		quote: {
+			text: "For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented.",
+			author: "Seventh Ecumenical Council",
+			work: "Decree (787)",
+			volume: "Nicene and Post-Nicene Fathers 2.14",
+		},
 		condemned: {
 			year: "787",
 			where: "Nicaea",
@@ -231,6 +255,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If Christ had no human will, then “not my will, but yours, be done” was only a show. No human being has then ever fully obeyed God, and our will, where sin begins, is left unhealed.",
 		orthodox:
 			"Christ has two natural wills and two natural energies, divine and human. They are never opposed: his human will freely follows the divine.",
+		quote: {
+			text: "And these two natural wills are not contrary the one to the other (God forbid!) … but his human will follows and that not as resisting and reluctant, but rather as subject to his divine and omnipotent will.",
+			author: "Sixth Ecumenical Council",
+			work: "Definition of Faith (681)",
+			volume: "Nicene and Post-Nicene Fathers 2.14",
+		},
 		condemned: {
 			year: "680–681",
 			where: "Constantinople",
@@ -285,6 +315,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If the Word and Jesus are two, then only a man died for us, and the death of a man cannot save the world. In the Eucharist we would receive the flesh of a man, and not the life-giving flesh of God.",
 		orthodox:
 			"Jesus Christ is one person, the Word of God, who took flesh and was born of the Virgin Mary. She is therefore truly Theotokos, Mother of God.",
+		quote: {
+			text: "If anyone will not confess that the Emmanuel is very God, and that therefore the Holy Virgin is the Mother of God (Theotokos), inasmuch as in the flesh she bore the Word of God made flesh … let him be anathema.",
+			author: "St Cyril of Alexandria",
+			work: "First of the Twelve Anathemas",
+			volume: "Nicene and Post-Nicene Fathers 2.14",
+		},
 		condemned: {
 			year: "431",
 			where: "Ephesus",
@@ -339,6 +375,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If bodies are the result of a fall, then the body is a prison to escape and its resurrection makes no sense. If everyone must be restored, then our choices do not finally matter, and a restored soul might even fall again.",
 		orthodox:
 			"Soul and body are created together, and both are good. The dead will be raised in their bodies, and Christ will judge the living and the dead.",
+		quote: {
+			text: "Further, body and soul were formed at one and the same time, not first the one and then the other, as Origen so senselessly supposes.",
+			author: "St John of Damascus",
+			work: "Exact Exposition of the Orthodox Faith 2.12",
+			volume: "Nicene and Post-Nicene Fathers 2.9",
+		},
 		condemned: {
 			year: "553",
 			where: "Constantinople",
@@ -393,6 +435,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If the Spirit is a creature, then baptism joins us to a creature, and what lives in us is not God. The holiness and deification that the Church promises would be impossible.",
 		orthodox:
 			"The Holy Spirit is Lord and Giver of life. He proceeds from the Father, and is worshipped and glorified together with the Father and the Son.",
+		quote: {
+			text: "Is the Spirit God? Most certainly. Well then, is He Consubstantial? Yes, if He is God.",
+			author: "St Gregory the Theologian",
+			work: "Oration 31.10",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "381",
 			where: "Constantinople",
@@ -447,6 +495,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If hunger, pain and death were foreign to Christ’s body, then his Passion was close to a performance. He would not have shared our condition, and could not be a comfort or an example to those who suffer.",
 		orthodox:
 			"Christ took our nature with its blameless weaknesses, such as hunger, tiredness and death. He bore them freely, and after the Resurrection his body is incorruptible.",
+		quote: {
+			text: "For if it were incorruptible it was not really, but only apparently, of the same essence as ours, and what the Gospel tells us happened, viz. the hunger, the thirst, the nails, the wound in His side, the death, did not actually occur.",
+			author: "St John of Damascus",
+			work: "Exact Exposition of the Orthodox Faith 3.28",
+			volume: "Nicene and Post-Nicene Fathers 2.9",
+		},
 		condemned: {
 			year: "6th century",
 			where: "Constantinople and the East",
@@ -494,6 +548,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If God can be defined, then he is no bigger than our idea of him. Faith becomes a matter of correct reasoning, prayer and awe lose their purpose, and the Son is again reduced to a creature.",
 		orthodox:
 			"God’s essence is beyond all knowledge. The Son is of one essence with the Father, and is distinguished from him only by being begotten.",
+		quote: {
+			text: "… in my opinion it is impossible to express Him, and yet more impossible to conceive Him.",
+			author: "St Gregory the Theologian",
+			work: "Oration 28.4",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "381",
 			where: "Constantinople",
@@ -549,6 +609,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If the Son returns into God, then the Incarnation is temporary, and so is our union with God through it. We would lose the very person in whom we were promised eternal life.",
 		orthodox:
 			"The Father, the Son and the Holy Spirit are eternally three persons. Christ sits at the right hand of the Father, and his kingdom shall have no end.",
+		quote: {
+			text: "And shouldest thou ever hear any say that the kingdom of Christ shall have an end, abhor the heresy …",
+			author: "St Cyril of Jerusalem",
+			work: "Catechetical Lecture 15.27",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "381",
 			where: "Constantinople",
@@ -602,6 +668,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If prayer alone saves, then baptism, Communion and the Church herself can be set aside. People begin to trust their own experiences, and are easily led into pride and delusion.",
 		orthodox:
 			"Baptism cleanses us from sin and gives us new life in Christ. Prayer, the sacraments, work and love of our neighbour belong together.",
+		quote: {
+			text: "Great is the Baptism that lies before you: a ransom to captives; a remission of offences; a death of sin; a new-birth of the soul …",
+			author: "St Cyril of Jerusalem",
+			work: "Procatechesis 16",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "431",
 			where: "Ephesus",
@@ -653,6 +725,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If Christ has only one activity, then his human actions were not really human. God would act through a passive instrument, and our own work with God’s grace would have no foundation in Christ.",
 		orthodox:
 			"Christ has two natural energies, divine and human, without division or confusion. The same person raises Lazarus as God and weeps for him as man.",
+		quote: {
+			text: "For each form does what is proper to it with the co-operation of the other; that is the Word performing what appertains to the Word, and the flesh carrying out what appertains to the flesh.",
+			author: "St Leo the Great",
+			work: "Tome to Flavian (Letter 28)",
+			volume: "Nicene and Post-Nicene Fathers 2.12",
+		},
 		condemned: {
 			year: "680–681",
 			where: "Constantinople",
@@ -706,6 +784,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If willpower is enough, then the cross was not necessary, and neither are prayer, baptism or Communion. The strong become proud of themselves, and the weak are left without hope.",
 		orthodox:
 			"We inherit death and corruption from Adam, though not his personal guilt. Salvation is synergy: God’s grace comes first, and our free will works with it.",
+		quote: {
+			text: "For the Lord spake concerning the fruits of the commandments, when he said: “Without me ye can do nothing,” and not “Without me ye could do it but with difficulty.”",
+			author: "Council of Carthage (418)",
+			work: "Canon on grace",
+			volume: "Nicene and Post-Nicene Fathers 2.14",
+		},
 		condemned: {
 			year: "431",
 			where: "Ephesus",
@@ -759,6 +843,12 @@ export const ECUMENICAL: Heresy[] = [
 			"If there are three essences, then Christians believe in several gods, like the pagans. The Son could not say “I and the Father are one”, and in knowing him we would not know the Father.",
 		orthodox:
 			"There is one God, the Father, with his Son and his Spirit, one in essence and undivided. The persons differ only in how they exist: unbegotten, begotten and proceeding.",
+		quote: {
+			text: "No sooner do I conceive of the One than I am illumined by the Splendour of the Three; no sooner do I distinguish Them than I am carried back to the One.",
+			author: "St Gregory the Theologian",
+			work: "Oration 40.41",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "680–681",
 			where: "Constantinople",

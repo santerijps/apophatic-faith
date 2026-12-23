@@ -20,7 +20,7 @@ know, and wants another round.
 - **Results:** score, missed questions linked to their dictionary entries, and the Christ scene
   after a failed "Know by heart" quiz.
 - **Dictionary:** searchable, filterable by era or council. Each entry gives what was taught, why
-  it was rejected, what false conclusions it leads to, the Orthodox teaching, when, where and by whom it was condemned, and sources.
+  it was rejected, what false conclusions it leads to, the Orthodox teaching, a quote from a Father or council, when, where and by whom it was condemned, and sources.
 - **Settings:** timer normal, extended or off.
 
 **Non-goals:** accounts, saved scores, leaderboards, backend, other languages, offline install,

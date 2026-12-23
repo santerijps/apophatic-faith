@@ -53,7 +53,7 @@ gentle "Return and learn" button. With `prefers-reduced-motion` it appears witho
 - Heresies rejected without a council (e.g. Marcionism) say so: "rejected by the Fathers, c. 144".
 - Later teachings such as the filioque are included, but the app describes the teaching and never
   labels today's Catholics, Protestants or Oriental Orthodox as heretics.
-- 30–40 entries, drafted with sources. The project owner reviews every entry. Until then it has
+- 30–40 entries, drafted with sources to check against. The project owner reviews every entry. Until then it has
   `reviewed: false` and shows an "Unreviewed" label.
 
 ## Key decisions

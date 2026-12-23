@@ -1,0 +1,505 @@
+import type { Heresy } from "../heresies";
+
+/** Rejected before the First Ecumenical Council (325). */
+export const EARLY: Heresy[] = [
+	{
+		id: "adoptionism",
+		name: "Adoptionism",
+		aliases: ["Dynamic Monarchianism"],
+		claim: "Jesus was a holy man whom God adopted as his Son.",
+		flaw: "The Word did not descend on a man who already existed. He himself became man, and was Son of God before all ages.",
+		taught: "Theodotus of Byzantium taught in Rome that Jesus was a man on whom divine power descended at his baptism. Paul of Samosata, bishop of Antioch, later taught that the Word dwelt in Jesus as a power, and not as a person.",
+		rejected:
+			"It makes Christ a man who rose to God, instead of God who came down to us. A man promoted to sonship cannot give others a share in the life of God.",
+		orthodox:
+			"Jesus Christ is the eternal Son of God by nature, not by adoption. We are the ones adopted, by grace, through him.",
+		condemned: {
+			year: "268",
+			where: "Antioch",
+			by: "Council of Antioch, against Paul of Samosata",
+			period: "early",
+		},
+		taughtBy: "Theodotus of Byzantium, Paul of Samosata",
+		opposedBy: "St Victor of Rome, St Gregory the Wonderworker",
+		sources: ["Eusebius of Caesarea, Church History 5.28 and 7.27–30"],
+		statements: [
+			"Jesus was an ordinary man of great virtue. At his baptism God’s power came down on him and he was made Son of God.",
+			"The Son of God did not exist before Mary gave birth. Jesus earned that title by his holiness.",
+		],
+		correction:
+			"Jesus Christ was the Son of God before all ages, and did not become so by merit.",
+		distractors: [
+			{
+				text: "The Son was created before the ages, and later took flesh.",
+				heresy: "Arianism",
+			},
+			{
+				text: "The Father himself was born as Jesus.",
+				heresy: "Sabellianism",
+			},
+			{
+				text: "The Son came down, but only seemed to be a man.",
+				heresy: "Docetism",
+			},
+		],
+		clue: "Ask when the sonship of Christ began, if it began at all.",
+		hints: [
+			"It appeared in Rome in the second century and in Antioch in the third.",
+			"It sees Christ as a man raised up, not as God come down.",
+			"A bishop of Antioch, Paul of Samosata, was deposed for a form of it.",
+			"Its name comes from the idea that God took Jesus as his son, as one takes in a child.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "docetism",
+		name: "Docetism",
+		aliases: [],
+		claim: "Christ only seemed to have a body and to suffer.",
+		flaw: "If Christ only seemed to suffer, we only seem to be saved. “The Word became flesh” (John 1:14).",
+		taught: "Some early teachers thought matter too low for God. They said that Christ’s body was an appearance, and that he did not really eat, suffer or die.",
+		rejected:
+			"The apostles saw and touched the Lord (1 John 1:1). St Ignatius, on his way to martyrdom, asked why he should be in chains if Christ suffered only in appearance.",
+		orthodox:
+			"The Son of God truly became man. He was truly born, truly suffered, truly died in the flesh, and truly rose in the body.",
+		condemned: {
+			year: "early 2nd century",
+			where: "Antioch and Asia Minor",
+			by: "Rejected by the Fathers",
+			period: "early",
+		},
+		taughtBy: "Various teachers, including some Gnostics",
+		opposedBy: "St Ignatius of Antioch, St Irenaeus of Lyons",
+		sources: [
+			"1 John 4:2–3",
+			"St Ignatius of Antioch, Letter to the Smyrnaeans",
+		],
+		statements: [
+			"Christ came among us in the likeness of a man, but his body was only an appearance.",
+			"The nails did not hurt Christ. He seemed to suffer and die, but God cannot truly have flesh.",
+		],
+		correction:
+			"Christ took real flesh, and truly suffered, died and rose in it.",
+		distractors: [
+			{
+				text: "Christ had real flesh, but the Word took the place of his mind.",
+				heresy: "Apollinarianism",
+			},
+			{
+				text: "A man named Jesus suffered, while the Word who dwelt in him stood apart.",
+				heresy: "Nestorianism",
+			},
+			{
+				text: "Christ’s flesh was real at first, but was then absorbed into his divinity.",
+				heresy: "Eutychianism",
+			},
+		],
+		clue: "Remember the words “The Word became flesh”.",
+		hints: [
+			"It is one of the oldest errors about Christ.",
+			"The First Letter of John already warns against it.",
+			"St Ignatius of Antioch wrote against it on his way to martyrdom.",
+			"Its name comes from the Greek word for “to seem”.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "donatism",
+		name: "Donatism",
+		aliases: [],
+		claim: "Sacraments given by unworthy clergy are not valid.",
+		flaw: "Christ is the one who baptises and sanctifies. The sin of a priest does not cancel the gift of God.",
+		taught: "After the persecution of Diocletian, some Christians in North Africa held that clergy who had handed over the Scriptures had lost the power to celebrate the sacraments. They set up their own bishops and rebaptised those who joined them.",
+		rejected:
+			"The Church’s holiness comes from Christ, not from the merits of her ministers. If it depended on them, no one could be sure of his own baptism.",
+		orthodox:
+			"The sacraments are the work of God in the Church. An unworthy priest will answer for his sins, but the grace he hands on is not his own.",
+		condemned: {
+			year: "314",
+			where: "Arles",
+			by: "Council of Arles",
+			period: "early",
+		},
+		taughtBy: "Donatus of Carthage",
+		opposedBy: "St Optatus of Milevis, St Augustine of Hippo",
+		sources: [
+			"St Optatus of Milevis, Against the Donatists",
+			"St Augustine, On Baptism, Against the Donatists",
+		],
+		statements: [
+			"A bishop who betrayed the faith under persecution can no longer give true sacraments, and those he baptised must be baptised again.",
+			"The Church is a community of the pure. The sacraments of a sinful priest are empty.",
+		],
+		correction:
+			"Christ himself acts in the sacraments, so a priest’s sins do not make them invalid.",
+		distractors: [
+			{
+				text: "Sacraments are not needed by those who pray without ceasing.",
+				heresy: "Messalianism",
+			},
+			{
+				text: "The sacraments are only symbols, so it does not matter who gives them.",
+			},
+			{
+				text: "A priest’s sins do not matter, since he will not be judged for them.",
+			},
+		],
+		clue: "Ask who it is that acts in the sacraments.",
+		hints: [
+			"It began as a dispute after a persecution.",
+			"It divided the Church in North Africa for more than a century.",
+			"St Augustine wrote at length against it.",
+			"The Council of Arles rejected it in 314. It is named after a bishop of Carthage.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "ebionism",
+		name: "Ebionism",
+		aliases: [],
+		claim: "Jesus was the son of Joseph and Mary, and Christians must keep the whole Law of Moses.",
+		flaw: "The apostles decided that the Law of Moses does not bind Gentile Christians (Acts 15), and Christ was born of a virgin.",
+		taught: "The Ebionites honoured Jesus as Messiah and prophet, but most denied his divinity and his birth from a virgin. They kept circumcision and the Law of Moses, and rejected the apostle Paul.",
+		rejected:
+			"It leaves Christ as only a teacher of the old Law. If the Law could save, Christ died for nothing (Galatians 2:21).",
+		orthodox:
+			"Christ is God incarnate, born of the Virgin. He fulfils the Law, and we are saved by grace in him and not by keeping the Law of Moses.",
+		condemned: {
+			year: "2nd century",
+			where: "Palestine and Syria",
+			by: "Rejected by the Fathers",
+			period: "early",
+		},
+		taughtBy: "Jewish Christian groups known as Ebionites",
+		opposedBy: "St Irenaeus of Lyons, St Epiphanius of Cyprus",
+		sources: ["Acts 15", "St Irenaeus of Lyons, Against Heresies 1.26"],
+		statements: [
+			"Jesus the Messiah was the natural son of Joseph and Mary. His followers must be circumcised and keep the Law of Moses.",
+			"The letters of Paul are to be rejected, for he abandoned the Law. Jesus was a prophet who came to confirm it.",
+		],
+		correction:
+			"Christ was born of the Virgin and fulfilled the Law, and Christians are not bound to the Law of Moses.",
+		distractors: [
+			{
+				text: "The Law was given by a lesser god, and the Old Testament must be rejected.",
+				heresy: "Marcionism",
+			},
+			{
+				text: "Christ passed through the Virgin without taking flesh from her.",
+				heresy: "Gnosticism",
+			},
+			{
+				text: "The age of Christ is over, and new prophets now complete his teaching.",
+				heresy: "Montanism",
+			},
+		],
+		clue: "Remember what the apostles decided in Jerusalem (Acts 15).",
+		hints: [
+			"It is among the earliest errors, and arose near where the Church began.",
+			"Its followers rejected the letters of St Paul.",
+			"It kept circumcision and denied the birth of Christ from a virgin.",
+			"Its name comes from the Hebrew word for “poor”.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "gnosticism",
+		name: "Gnosticism",
+		aliases: ["Valentinianism"],
+		claim: "The world was made by a lesser power, and secret knowledge frees the soul from it.",
+		flaw: "God himself made the world, and made it good. The faith of the apostles was preached openly, not in secret.",
+		taught: "Many different schools taught that the highest God is unknown and did not make this world, which is the work of an inferior power. A few people carry a divine spark, and are saved by secret knowledge of their origin.",
+		rejected:
+			"It despises God’s creation, splits humanity into the few and the many, and replaces Christ’s cross with information. St Irenaeus answered it with the public teaching that the churches received from the apostles.",
+		orthodox:
+			"The one God made all things, visible and invisible, and saw that they were good. Salvation is union with God in Christ, offered to everyone.",
+		condemned: {
+			year: "2nd century",
+			where: "Rome, Lyons and Alexandria",
+			by: "Rejected by the Fathers",
+			period: "early",
+		},
+		taughtBy: "Valentinus, Basilides and others",
+		opposedBy: "St Irenaeus of Lyons, St Hippolytus of Rome",
+		sources: ["St Irenaeus of Lyons, Against Heresies"],
+		statements: [
+			"The Saviour gave a secret teaching to a few. Those who carry the divine spark are saved by knowing where they came from.",
+			"Wisdom fell from the heavenly fullness, and from her error came the ignorant craftsman who made this world.",
+		],
+		correction:
+			"The one good God made the world, and Christ’s teaching is handed down openly for all.",
+		distractors: [
+			{
+				text: "Two eternal powers, Light and Darkness, made the world by their struggle.",
+				heresy: "Manichaeism",
+			},
+			{
+				text: "The world was not made. It has always existed beside God.",
+			},
+			{
+				text: "A just but harsh god made the world, and Christ’s Father is another God.",
+				heresy: "Marcionism",
+			},
+		],
+		clue: "Remember how the Creed begins: “Maker of heaven and earth”.",
+		hints: [
+			"It was a family of many schools, not a single sect.",
+			"It looks down on the material world.",
+			"St Irenaeus of Lyons wrote five books against it.",
+			"Its name comes from the Greek word for “knowledge”.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "manichaeism",
+		name: "Manichaeism",
+		aliases: [],
+		claim: "Good and evil are two eternal powers, and matter belongs to the evil one.",
+		flaw: "Evil is not a power beside God. Everything God made is good, and evil is the misuse of freedom.",
+		taught: "Mani, a third-century prophet in Persia, combined several religions into one. He taught that Light and Darkness have fought from eternity, and that particles of light are trapped in matter and must be set free.",
+		rejected:
+			"It gives God an eternal rival and blames the body for sin. It takes away human responsibility, since evil becomes a substance in us and not something we choose.",
+		orthodox:
+			"God alone is without beginning, and all he made is good. Evil has no nature of its own. It comes from the free will of creatures who turn away from God.",
+		condemned: {
+			year: "3rd–4th centuries",
+			where: "Persia and the Roman Empire",
+			by: "Rejected by the Fathers",
+			period: "early",
+		},
+		taughtBy: "Mani",
+		opposedBy: "St Cyril of Jerusalem, St Augustine of Hippo",
+		sources: [
+			"St Cyril of Jerusalem, Catechetical Lecture 6",
+			"St Augustine, Against Faustus",
+		],
+		statements: [
+			"Light and Darkness have been at war from eternity. Particles of light are trapped in matter, and the elect set them free.",
+			"Evil is a power without beginning, like God. The human body is its work.",
+		],
+		correction:
+			"God alone is eternal, all he made is good, and evil comes from the misuse of freedom.",
+		distractors: [
+			{
+				text: "God made evil together with good, so that each would have its place.",
+			},
+			{
+				text: "Satan, God’s elder son, made the visible world.",
+				heresy: "Bogomilism",
+			},
+			{
+				text: "The soul fell into evil before it was given a body.",
+				heresy: "Origenism",
+			},
+		],
+		clue: "Ask whether anything besides God is without beginning.",
+		hints: [
+			"It began outside the Roman Empire.",
+			"It spread from North Africa as far as China.",
+			"St Augustine belonged to it before his conversion.",
+			"It is named after a Persian prophet of the third century.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "marcionism",
+		name: "Marcionism",
+		aliases: [],
+		claim: "The God of the Old Testament is not the Father of Jesus Christ.",
+		flaw: "Christ himself says that Moses and the prophets spoke of him (Luke 24:27). There is one God of both Testaments.",
+		taught: "Marcion came to Rome around 140. He taught that the creator in the Old Testament is a just but harsh god, and that Jesus revealed another God, who is love. He accepted only an edited Gospel of Luke and ten letters of Paul.",
+		rejected:
+			"It cuts Christ off from the promises he fulfilled and from the world he came to save. The Church answered by holding fast to the whole of Scripture.",
+		orthodox:
+			"The Father of our Lord Jesus Christ is the God of Abraham and the maker of heaven and earth. The Old Testament speaks of Christ and is Holy Scripture.",
+		condemned: {
+			year: "c. 144",
+			where: "Rome",
+			by: "Church of Rome, which expelled Marcion",
+			period: "early",
+		},
+		taughtBy: "Marcion of Sinope",
+		opposedBy: "St Justin Martyr, St Irenaeus of Lyons",
+		sources: [
+			"St Irenaeus of Lyons, Against Heresies 1.27",
+			"Tertullian, Against Marcion",
+		],
+		statements: [
+			"The Old Testament speaks of a harsh god of justice. Jesus revealed a different God, who is love and was unknown before.",
+			"Christians should put away the Old Testament. Only the Gospel of Luke and the letters of Paul are to be read, and even they need correcting.",
+		],
+		correction:
+			"One God speaks in both Testaments, and he is the Father of Jesus Christ.",
+		distractors: [
+			{
+				text: "One God speaks in both Testaments, so Christians must keep the Law of Moses.",
+				heresy: "Ebionism",
+			},
+			{
+				text: "Father, Son and Spirit are three names for the God of the Old Testament.",
+				heresy: "Sabellianism",
+			},
+			{
+				text: "The Old Testament is only for those who have secret knowledge.",
+				heresy: "Gnosticism",
+			},
+		],
+		clue: "Remember what Christ explained on the road to Emmaus.",
+		hints: [
+			"It troubled the Church of Rome in the second century.",
+			"It pushed the Church to state clearly which books are Scripture.",
+			"Its teacher was a wealthy shipowner from Sinope on the Black Sea.",
+			"He was expelled from the Church of Rome around 144, and his gift of money was returned.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "montanism",
+		name: "Montanism",
+		aliases: ["Phrygian heresy"],
+		claim: "The Holy Spirit now speaks through new prophets, who complete the teaching of Christ.",
+		flaw: "The Spirit was given to the whole Church at Pentecost. He leads us into Christ’s truth, not beyond it.",
+		taught: "Montanus, with the prophetesses Priscilla and Maximilla, spoke in ecstasy in Phrygia as the voice of the Paraclete. They announced that the heavenly Jerusalem was about to descend there, and demanded stricter fasting and no second marriages.",
+		rejected:
+			"It placed private revelations above the faith received from the apostles. The Church does not reject prophecy, but tests it by that faith.",
+		orthodox:
+			"The faith was delivered once for all to the saints (Jude 3). The Holy Spirit lives in the Church and keeps her in that faith.",
+		condemned: {
+			year: "late 2nd century",
+			where: "Asia Minor",
+			by: "Local councils of bishops",
+			period: "early",
+		},
+		taughtBy: "Montanus, Priscilla and Maximilla",
+		opposedBy: "St Apollinaris of Hierapolis",
+		sources: ["Eusebius of Caesarea, Church History 5.16–19"],
+		statements: [
+			"The Paraclete promised by Christ speaks now through our prophets, and their words complete the Gospel.",
+			"The heavenly Jerusalem will soon descend in Phrygia. Until then the new prophecy forbids second marriages and commands new fasts.",
+		],
+		correction:
+			"The faith was given once for all through the apostles, and the Spirit keeps the Church in it.",
+		distractors: [
+			{
+				text: "The Spirit is a lesser servant, so his prophets may be mistaken.",
+				heresy: "Pneumatomachianism",
+			},
+			{
+				text: "The Spirit ceased to act in the Church when the apostles died.",
+			},
+			{
+				text: "The Spirit’s true teaching is secret, and was given only to a few.",
+				heresy: "Gnosticism",
+			},
+		],
+		clue: "Ask whether the teaching of the apostles is lacking anything.",
+		hints: [
+			"It was very strict about fasting and marriage.",
+			"The writer Tertullian joined it.",
+			"It arose in Phrygia in the second century.",
+			"Two women, Priscilla and Maximilla, prophesied beside its founder.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "novatianism",
+		name: "Novatianism",
+		aliases: ["Cathari (ancient)"],
+		claim: "The Church cannot forgive those who denied Christ under persecution.",
+		flaw: "Christ gave his Church the power to forgive sins, and he restored Peter, who had denied him.",
+		taught: "After the persecution of Decius, the Roman priest Novatian opposed receiving back those who had offered sacrifice to idols. He had himself made a rival bishop. His followers later refused forgiveness for all grave sins after baptism.",
+		rejected:
+			"It shuts the door that Christ left open to the repentant. The Church is a hospital for sinners, and not a gathering of people who need no healing.",
+		orthodox:
+			"There is no sin that cannot be forgiven when someone repents. The Church receives back the fallen through confession and penance.",
+		condemned: {
+			year: "251",
+			where: "Rome",
+			by: "Council of Rome under St Cornelius",
+			period: "early",
+		},
+		taughtBy: "Novatian of Rome",
+		opposedBy: "St Cornelius of Rome, St Cyprian of Carthage",
+		sources: [
+			"Eusebius of Caesarea, Church History 6.43",
+			"First Ecumenical Council, Canon 8, on receiving its followers",
+		],
+		statements: [
+			"Those who sacrificed to idols under persecution may weep and repent, but the Church has no power to forgive them.",
+			"After baptism there is no forgiveness in the Church for grave sins. Such sinners must be left to God alone.",
+		],
+		correction:
+			"The Church can forgive every sin of those who repent, even denial of Christ.",
+		distractors: [
+			{
+				text: "Denying Christ under threat is no sin, so it needs no forgiveness.",
+			},
+			{
+				text: "The fallen may return, but a priest who fell can never again give true sacraments.",
+				heresy: "Donatism",
+			},
+			{
+				text: "Those whom God has chosen are forgiven, whether they repent or not.",
+			},
+		],
+		clue: "Remember how Christ received Peter after his denial.",
+		hints: [
+			"It began after the persecution of Decius.",
+			"Its followers called themselves “the pure”.",
+			"St Cyprian of Carthage wrote against it.",
+			"It is named after a Roman priest who had himself made bishop against St Cornelius in 251.",
+		],
+		reviewed: false,
+	},
+	{
+		id: "sabellianism",
+		name: "Sabellianism",
+		aliases: ["Modalism", "Patripassianism"],
+		claim: "Father, Son and Holy Spirit are one person who appears in three ways.",
+		flaw: "The Son prays to the Father and sends the Spirit. These are real persons, not masks worn by one.",
+		taught: "Sabellius and others wanted to protect the oneness of God. They taught that God is a single person who showed himself as Father in creation, as Son in the Incarnation and as Spirit in the Church.",
+		rejected:
+			"It makes the life of Christ a kind of theatre. At his baptism the Son stands in the water, the Father speaks and the Spirit descends, all at the same time.",
+		orthodox:
+			"God is one in essence and three in persons. The Father, the Son and the Holy Spirit are truly distinct, and are never separated.",
+		condemned: {
+			year: "c. 220",
+			where: "Rome",
+			by: "Church of Rome, under St Callistus",
+			period: "early",
+		},
+		taughtBy: "Noetus, Praxeas and Sabellius",
+		opposedBy: "St Hippolytus of Rome, St Dionysius of Alexandria",
+		sources: [
+			"St Hippolytus of Rome, Against Noetus",
+			"Second Ecumenical Council, Canon 1, which condemns it again",
+		],
+		statements: [
+			"Father, Son and Holy Spirit are three names for one person, who has shown himself in three ways.",
+			"It was the Father himself who was born and suffered, for he and the Son are the same person.",
+		],
+		correction:
+			"Father, Son and Holy Spirit are three distinct persons of one essence.",
+		distractors: [
+			{
+				text: "Father, Son and Holy Spirit are three Gods who act in harmony.",
+				heresy: "Tritheism",
+			},
+			{
+				text: "Only the Father is God. The Son and the Spirit are his creatures.",
+				heresy: "Arianism",
+			},
+			{
+				text: "Father, Son and Holy Spirit are three parts that together make up God.",
+			},
+		],
+		clue: "Remember what happened at the baptism of Christ in the Jordan.",
+		hints: [
+			"It wanted to defend the belief that God is one.",
+			"It leaves no real difference between the Father and the Son.",
+			"The Theophany in the Jordan shows its error.",
+			"It is named after a teacher who was expelled in Rome around 220.",
+		],
+		reviewed: false,
+	},
+];

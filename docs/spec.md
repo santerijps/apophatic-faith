@@ -20,7 +20,7 @@ know, and wants another round.
 - **Results:** score, missed questions linked to their dictionary entries, and the Christ scene
   after a failed "Know by heart" quiz.
 - **Dictionary:** searchable, filterable by era or council. Each entry gives what was taught, why
-  it was rejected, the Orthodox teaching, when, where and by whom it was condemned, and sources.
+  it was rejected, what false conclusions it leads to, the Orthodox teaching, when, where and by whom it was condemned, and sources.
 - **Settings:** timer normal, extended or off.
 
 **Non-goals:** accounts, saved scores, leaderboards, backend, other languages, offline install,
@@ -30,12 +30,13 @@ sound.
 
 Each quiz has 10 questions. 7 or more correct is a pass.
 
-| Quiz type                   | With hints                        | Know by heart |
-| --------------------------- | --------------------------------- | ------------- |
-| Orthodox or heresy?         | 1 guess, hint available first     | 1 guess, 20 s |
-| Find the flaw (4 options)   | 3 guesses, a hint after each miss | 1 guess, 20 s |
-| Name the heresy (full list) | 5 guesses, a hint after each miss | 1 guess, 40 s |
+| Quiz type                 | With hints                        | Know by heart |
+| ------------------------- | --------------------------------- | ------------- |
+| Orthodox or heresy?       | 1 guess, hint available first     | 1 guess, 20 s |
+| Find the flaw (4 options) | 3 guesses, a hint after each miss | 1 guess, 20 s |
+| Name the heresy (search)  | 5 guesses, a hint after each miss | 1 guess, 40 s |
 
+- "Name the heresy" offers no list. Names that begin with what the user types appear as they type.
 - "With hints" has no time limit. Running out of time counts as a wrong answer.
 - The timer setting can extend the limits or turn them off (WCAG 2.2.1).
 - A correct answer counts as one point however many guesses it took.

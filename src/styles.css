@@ -519,6 +519,10 @@ blockquote {
 	background: var(--soft);
 	cursor: default;
 }
+.tried {
+	margin-top: 1rem;
+	color: var(--muted);
+}
 .verdict {
 	display: flex;
 	align-items: center;
@@ -540,7 +544,7 @@ blockquote {
 .pair .bad {
 	border-color: var(--red);
 }
-.pair .rubric {
+.pair .rubric:first-child {
 	margin-top: 0;
 }
 .score {

@@ -11,6 +11,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Apollinaris, bishop of Laodicea, was a firm opponent of Arianism. To protect the unity of Christ, he taught that the Word took human flesh but not a rational human soul. The divine Word did in Christ what the mind does in us.",
 		rejected:
 			"It makes Christ’s humanity incomplete. The human mind is where sin begins and so most needs healing. If the Word did not take a human mind, he did not heal ours.",
+		consequence:
+			"If Christ had no human mind, then he never thought, learned or chose as a man, and his obedience was not human obedience. Our minds stay unhealed, and salvation reaches only the flesh.",
 		orthodox:
 			"The Word became fully human. He took a body, a soul and a mind like ours in everything except sin, and he remained fully God.",
 		condemned: {
@@ -64,6 +66,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Arius, a priest of Alexandria, taught that only the Father is without beginning. The Father made the Son out of nothing, before the ages, and through him made everything else. The Son is therefore called God, but is not God as the Father is.",
 		rejected:
 			"The Church worships the Son and is baptised in his name, and it does not worship creatures. Only God can save and deify us, so a created Son could not be our Saviour.",
+		consequence:
+			"If the Son is a creature, then Christians worship a creature, which is idolatry. God himself has not come to us, and the one who claims to unite us with God stands on our side of the gulf.",
 		orthodox:
 			"The Son is begotten of the Father before all ages, not made. He is of one essence (homoousios) with the Father, and equally eternal.",
 		condemned: {
@@ -117,6 +121,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Eutyches, the head of a monastery in Constantinople, confessed that Christ was from two natures before the union, but had one nature after it. He hesitated to say that Christ’s body is of one essence with ours.",
 		rejected:
 			"It makes Christ’s humanity disappear into his divinity. He would then no longer be truly human, and human nature would be dissolved rather than saved.",
+		consequence:
+			"If the human is absorbed by the divine, then union with God destroys what we are. Our own salvation would mean ceasing to be human, and no one of our nature would sit at the right hand of the Father.",
 		orthodox:
 			"Christ is one person in two natures, united without confusion, without change, without division and without separation. He is of one essence with the Father in his divinity, and of one essence with us in his humanity.",
 		condemned: {
@@ -169,6 +175,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "From the 720s several Byzantine emperors had icons removed and destroyed. The iconoclasts argued that veneration of icons was idolatry, and that an icon of Christ either separates his humanity from his divinity or confuses the two.",
 		rejected:
 			"God forbade images of himself when he had not been seen. In Christ he took a visible body. To refuse his image is to put the reality of the Incarnation in doubt. An icon shows a person, not a nature.",
+		consequence:
+			"If Christ cannot be depicted, then it seems he was not truly seen and touched, and the Incarnation becomes an idea. Matter could not carry holiness, which also puts relics, the cross and the sacraments in doubt.",
 		orthodox:
 			"Icons of Christ, the Mother of God, the angels and the saints are to be made and venerated. This veneration is not the worship that belongs to God alone, and it passes from the image to the one depicted.",
 		condemned: {
@@ -219,6 +227,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "In the seventh century Patriarch Sergius of Constantinople proposed the formula of one will in Christ, hoping to reconcile those who had rejected the Council of Chalcedon. The emperor Heraclius made it official in the Ekthesis of 638.",
 		rejected:
 			"Will belongs to nature. If Christ had no human will, his humanity was incomplete and our own will was not healed. St Maximus the Confessor defended this and suffered mutilation and exile for it.",
+		consequence:
+			"If Christ had no human will, then “not my will, but yours, be done” was only a show. No human being has then ever fully obeyed God, and our will, where sin begins, is left unhealed.",
 		orthodox:
 			"Christ has two natural wills and two natural energies, divine and human. They are never opposed: his human will freely follows the divine.",
 		condemned: {
@@ -271,6 +281,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Nestorius, archbishop of Constantinople, objected to calling Mary Theotokos, “she who gave birth to God”, and preferred Christotokos. He spoke of the Word and the man Jesus as joined together, in a way that his opponents understood as two persons.",
 		rejected:
 			"It divides Christ into two. If the one who was born, suffered and died was only a man joined to God, then God himself did not become man for our salvation.",
+		consequence:
+			"If the Word and Jesus are two, then only a man died for us, and the death of a man cannot save the world. In the Eucharist we would receive the flesh of a man, and not the life-giving flesh of God.",
 		orthodox:
 			"Jesus Christ is one person, the Word of God, who took flesh and was born of the Virgin Mary. She is therefore truly Theotokos, Mother of God.",
 		condemned: {
@@ -323,6 +335,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Origen, a learned and influential teacher of the third century, proposed that souls existed and fell before receiving bodies. Later followers, above all Evagrius and monks in Palestine, developed this into a system that ends with every spirit restored to its first state.",
 		rejected:
 			"It makes the body a result of sin instead of God’s good creation, and leaves little room for the resurrection of the body. It also treats the final restoration of all, even the demons, as a certainty, against human freedom and Christ’s own warnings.",
+		consequence:
+			"If bodies are the result of a fall, then the body is a prison to escape and its resurrection makes no sense. If everyone must be restored, then our choices do not finally matter, and a restored soul might even fall again.",
 		orthodox:
 			"Soul and body are created together, and both are good. The dead will be raised in their bodies, and Christ will judge the living and the dead.",
 		condemned: {
@@ -375,6 +389,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "In the fourth century some who accepted, or nearly accepted, the divinity of the Son would not say the same of the Holy Spirit. They called him a servant like the angels, though greater. Their opponents named them Pneumatomachi, “fighters against the Spirit”.",
 		rejected:
 			"We are baptised in the name of the Father, the Son and the Holy Spirit. If the Spirit were a creature, he could not unite us to God, and the Trinity would not be the Trinity.",
+		consequence:
+			"If the Spirit is a creature, then baptism joins us to a creature, and what lives in us is not God. The holiness and deification that the Church promises would be impossible.",
 		orthodox:
 			"The Holy Spirit is Lord and Giver of life. He proceeds from the Father, and is worshipped and glorified together with the Father and the Son.",
 		condemned: {
@@ -427,6 +443,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Julian of Halicarnassus taught that the body of Christ was incorruptible from the first moment of its union with the Word. Hunger, weariness and pain were not natural to it, and he felt them only because he allowed it each time, as if by a miracle.",
 		rejected:
 			"It makes the humanity of Christ different from ours. If hunger and death did not truly belong to the nature he took, he did not heal our mortal nature from within.",
+		consequence:
+			"If hunger, pain and death were foreign to Christ’s body, then his Passion was close to a performance. He would not have shared our condition, and could not be a comfort or an example to those who suffer.",
 		orthodox:
 			"Christ took our nature with its blameless weaknesses, such as hunger, tiredness and death. He bore them freely, and after the Resurrection his body is incorruptible.",
 		condemned: {
@@ -472,6 +490,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Aetius and Eunomius took the teaching of Arius further. They said that God’s essence is simply to be unbegotten, and that whoever knows this word knows God as well as he knows himself. Since the Son is begotten, his essence must be unlike the Father’s.",
 		rejected:
 			"It reduces God to a definition. The Cappadocian Fathers answered that “unbegotten” tells us how the Father exists, not what God is.",
+		consequence:
+			"If God can be defined, then he is no bigger than our idea of him. Faith becomes a matter of correct reasoning, prayer and awe lose their purpose, and the Son is again reduced to a creature.",
 		orthodox:
 			"God’s essence is beyond all knowledge. The Son is of one essence with the Father, and is distinguished from him only by being begotten.",
 		condemned: {
@@ -525,6 +545,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Marcellus, bishop of Ancyra, was an opponent of Arius. He was understood to teach that God is a single being who expands into Father, Son and Spirit for the sake of creation and salvation, and that this expansion will at last be drawn back.",
 		rejected:
 			"It makes the Son a passing phase in God. The Trinity is what God is eternally, and Christ remains God and man for ever.",
+		consequence:
+			"If the Son returns into God, then the Incarnation is temporary, and so is our union with God through it. We would lose the very person in whom we were promised eternal life.",
 		orthodox:
 			"The Father, the Son and the Holy Spirit are eternally three persons. Christ sits at the right hand of the Father, and his kingdom shall have no end.",
 		condemned: {
@@ -576,6 +598,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "The Messalians, whose name means “those who pray”, began in Syria and Mesopotamia. They taught that a demon lives in every person from birth, that baptism does not remove it, and that prayer alone brings freedom and even a bodily vision of God. Many refused to work.",
 		rejected:
 			"It makes the sacraments useless and measures grace by what a person feels. The Fathers taught unceasing prayer, but within the life of the Church.",
+		consequence:
+			"If prayer alone saves, then baptism, Communion and the Church herself can be set aside. People begin to trust their own experiences, and are easily led into pride and delusion.",
 		orthodox:
 			"Baptism cleanses us from sin and gives us new life in Christ. Prayer, the sacraments, work and love of our neighbour belong together.",
 		condemned: {
@@ -625,6 +649,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "In 633 Patriarch Cyrus of Alexandria reached a union with opponents of Chalcedon. It was based on the phrase that the one Christ works “with one theandric energy”. When St Sophronius protested, its supporters moved the discussion from energy to will.",
 		rejected:
 			"Activity belongs to nature. If Christ had only one, then either his divinity or his humanity did nothing, and Chalcedon was accepted in words only.",
+		consequence:
+			"If Christ has only one activity, then his human actions were not really human. God would act through a passive instrument, and our own work with God’s grace would have no foundation in Christ.",
 		orthodox:
 			"Christ has two natural energies, divine and human, without division or confusion. The same person raises Lazarus as God and weeps for him as man.",
 		condemned: {
@@ -676,6 +702,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "Pelagius, a strict moral teacher in Rome, and his follower Celestius taught that Adam’s sin harmed only Adam. Human nature is as healthy as ever, and grace is mainly the gift of free will, the law and Christ’s good example.",
 		rejected:
 			"If we could save ourselves, Christ would only be a teacher and not our Saviour. Everyone is born into a fallen and mortal condition that only he can heal.",
+		consequence:
+			"If willpower is enough, then the cross was not necessary, and neither are prayer, baptism or Communion. The strong become proud of themselves, and the weak are left without hope.",
 		orthodox:
 			"We inherit death and corruption from Adam, though not his personal guilt. Salvation is synergy: God’s grace comes first, and our free will works with it.",
 		condemned: {
@@ -727,6 +755,8 @@ export const ECUMENICAL: Heresy[] = [
 		taught: "In the sixth century the philosopher John Philoponus argued that a nature exists only in individuals. Each person of the Trinity would then have his own essence, alike in kind but not one, as three people share a common humanity.",
 		rejected:
 			"It breaks the unity of God and returns to the worship of many gods. St Gregory of Nyssa had already explained why we do not say “three Gods”.",
+		consequence:
+			"If there are three essences, then Christians believe in several gods, like the pagans. The Son could not say “I and the Father are one”, and in knowing him we would not know the Father.",
 		orthodox:
 			"There is one God, the Father, with his Son and his Spirit, one in essence and undivided. The persons differ only in how they exist: unbegotten, begotten and proceeding.",
 		condemned: {

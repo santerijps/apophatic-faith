@@ -199,6 +199,8 @@ export function Entry({ id }: { id: string }) {
 					<p>{heresy.taught}</p>
 					<h2 class="rubric">Why it was rejected</h2>
 					<p>{heresy.rejected}</p>
+					<h2 class="rubric">What it leads to</h2>
+					<p>{heresy.consequence}</p>
 					<h2 class="rubric">What the Church teaches</h2>
 					<p>{heresy.orthodox}</p>
 				</Headpiece>

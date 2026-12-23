@@ -35,6 +35,14 @@ function Unreviewed({ heresy }: { heresy: Heresy }) {
 	return heresy.reviewed ? null : <span class="flag">Unreviewed draft</span>;
 }
 
+function Name({ heresy }: { heresy: Heresy }) {
+	return (
+		<h1 tabIndex={-1} class={heresy.name.length > 14 ? "long" : ""}>
+			{heresy.name}
+		</h1>
+	);
+}
+
 export function Home() {
 	const heresy = heresyOfTheDay(new Date());
 	const [mode, setMode] = useState<Mode>("hints");
@@ -43,7 +51,7 @@ export function Home() {
 			<Headpiece>
 				<p class="kicker">Heresy of the day</p>
 				<Unreviewed heresy={heresy} />
-				<h1 tabIndex={-1}>{heresy.name}</h1>
+				<Name heresy={heresy} />
 				<p class="claim">“{heresy.claim}”</p>
 				<h2 class="rubric">Why it is wrong</h2>
 				<p>{heresy.flaw}</p>
@@ -185,7 +193,7 @@ export function Entry({ id }: { id: string }) {
 			<div class="entry">
 				<Headpiece>
 					<Unreviewed heresy={heresy} />
-					<h1 tabIndex={-1}>{heresy.name}</h1>
+					<Name heresy={heresy} />
 					<p class="claim">“{heresy.claim}”</p>
 					<h2 class="rubric">What was taught</h2>
 					<p>{heresy.taught}</p>

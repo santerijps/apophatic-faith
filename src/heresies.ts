@@ -1,3 +1,10 @@
+/** A wrong answer in "Find the flaw". */
+export interface Distractor {
+	text: string;
+	/** The heresy this answer belongs to, if it has a name. */
+	heresy?: string;
+}
+
 export interface Heresy {
 	id: string;
 	name: string;
@@ -15,6 +22,11 @@ export interface Heresy {
 	sources: string[];
 	/** Quiz statements. Each must point to this heresy and no other in the list of names. */
 	statements: string[];
+	/** Orthodox answer to every statement above. Must also stand alone as a true statement. */
+	correction: string;
+	distractors: [Distractor, Distractor, Distractor];
+	/** Points the way without revealing whether a statement is Orthodox. */
+	clue: string;
 	/** Shown one per wrong guess, from vague to nearly giving it away. */
 	hints: [string, string, string, string];
 	/** Set to true only once the project owner has checked the entry. */
@@ -49,6 +61,23 @@ export const HERESIES: Heresy[] = [
 			"Christ has a human body but no human mind. In him the Word himself took the mind’s place.",
 			"The human mind is changeable and prone to sin, so the Word cannot have taken one. In Christ, the divine mind governs human flesh.",
 		],
+		correction:
+			"The Word took a complete human nature: body, soul and mind.",
+		distractors: [
+			{
+				text: "The Word only appeared to have a human body.",
+				heresy: "Docetism",
+			},
+			{
+				text: "A man who was already living was adopted as Son of God.",
+				heresy: "Adoptionism",
+			},
+			{
+				text: "The Word’s humanity was absorbed into his divinity.",
+				heresy: "Eutychianism",
+			},
+		],
+		clue: "Ask whether anything human has been left out.",
 		hints: [
 			"Its teacher was a bishop who had fought against Arianism.",
 			"It leaves Christ’s human nature incomplete.",
@@ -84,6 +113,23 @@ export const HERESIES: Heresy[] = [
 			"The Father made the Son out of nothing. There was once when he was not, though he is the first and greatest of creatures.",
 			"Only the Father has no beginning. Before anything else he made the Word, and through the Word he made the world.",
 		],
+		correction:
+			"The Son is begotten of the Father before all ages, uncreated, and of one essence with him.",
+		distractors: [
+			{
+				text: "The Father and the Son are one person under two names.",
+				heresy: "Sabellianism",
+			},
+			{
+				text: "The Son was a man whom God adopted because of his virtue.",
+				heresy: "Adoptionism",
+			},
+			{
+				text: "The Father and the Son are two separate Gods.",
+				heresy: "Tritheism",
+			},
+		],
+		clue: "Remember the Creed: “begotten, not made”.",
 		hints: [
 			"It spread in the fourth century and had the support of several emperors.",
 			"It denies that the Son is of one essence with the Father.",
@@ -118,6 +164,23 @@ export const HERESIES: Heresy[] = [
 			"Christ was from two natures before the union, but after it there is only one, for the human was absorbed by the divine.",
 			"Christ’s humanity was lost in his divinity like a drop of honey in the sea. His body is not of the same essence as ours.",
 		],
+		correction:
+			"Christ is one person in two natures, divine and human, united without confusion.",
+		distractors: [
+			{
+				text: "Christ is two persons, one divine and one human, who act together.",
+				heresy: "Nestorianism",
+			},
+			{
+				text: "Christ is divine, with a human body but no human mind.",
+				heresy: "Apollinarianism",
+			},
+			{
+				text: "Christ is divine, and only seemed to be human.",
+				heresy: "Docetism",
+			},
+		],
+		clue: "Ask whether Christ is still one of us after the union.",
 		hints: [
 			"It arose among people who strongly opposed Nestorius.",
 			"It leaves Christ divine but no longer truly human.",
@@ -155,6 +218,18 @@ export const HERESIES: Heresy[] = [
 			"God cannot be depicted. Whoever paints Christ either divides him in two or confuses his divinity with his humanity.",
 			"To bow before a painted image of Christ or his Mother is idolatry. Such images must be taken down.",
 		],
+		correction:
+			"Christ may be depicted because he became truly human, and the honour shown to his icon passes to him.",
+		distractors: [
+			{
+				text: "Icons may be made to teach the faith, but must never be venerated.",
+			},
+			{
+				text: "Icons are to be given the same worship that is given to God.",
+			},
+			{ text: "The saints may be depicted, but Christ may not." },
+		],
+		clue: "Remember that the Word became flesh and was seen.",
 		hints: [
 			"It was enforced by emperors more than it was taught by theologians.",
 			"St John of Damascus wrote against it from outside the empire.",
@@ -190,6 +265,22 @@ export const HERESIES: Heresy[] = [
 			"Christ has two complete natures, divine and human, but only one will.",
 			"Two wills in Christ would mean conflict within him. We confess both of his natures, but a single will.",
 		],
+		correction:
+			"Christ has two natural wills, and his human will freely follows the divine.",
+		distractors: [
+			{
+				text: "Christ has two wills because he is two persons.",
+				heresy: "Nestorianism",
+			},
+			{
+				text: "Christ has only a divine will because he had no human mind.",
+				heresy: "Apollinarianism",
+			},
+			{
+				text: "Christ has two wills, and they struggled against each other.",
+			},
+		],
+		clue: "Remember Christ’s prayer in Gethsemane.",
 		hints: [
 			"It began as a compromise meant to restore unity in the empire.",
 			"Its opponents pointed to Christ’s prayer in Gethsemane.",
@@ -224,6 +315,23 @@ export const HERESIES: Heresy[] = [
 			"Mary gave birth only to the man Christ, in whom the Word of God dwelt as in a temple. She may be called Mother of Christ, but not Mother of God.",
 			"The Word and the man Jesus are two persons, joined in honour and will. The man died on the cross, but it cannot be said that God the Word died in the flesh.",
 		],
+		correction:
+			"God the Word himself was born of Mary and died on the cross in the flesh, so she is truly Mother of God.",
+		distractors: [
+			{
+				text: "Mary’s son was an ordinary man until God adopted him at his baptism.",
+				heresy: "Adoptionism",
+			},
+			{
+				text: "The Word passed through Mary without taking anything from her.",
+				heresy: "Gnosticism",
+			},
+			{
+				text: "Mary gave birth to the Word, who is the highest of God’s creatures.",
+				heresy: "Arianism",
+			},
+		],
+		clue: "Ask who was born of Mary: one person, or two?",
 		hints: [
 			"It was condemned in the fifth century.",
 			"Its teacher was archbishop of Constantinople.",
@@ -260,6 +368,21 @@ export const HERESIES: Heresy[] = [
 			"Souls existed before their bodies. They grew cold in their love for God, fell, and were given bodies as a result.",
 			"In the end every spirit, even the demons, will be restored to its first state, before there were bodies.",
 		],
+		correction:
+			"God creates soul and body together, raises the dead in their bodies, and will judge them.",
+		distractors: [
+			{
+				text: "The body was made by an evil power, and salvation is escape from it.",
+				heresy: "Manichaeism",
+			},
+			{
+				text: "Souls pass from one body to another until they are pure.",
+			},
+			{
+				text: "The soul dies with the body and is made anew at the resurrection.",
+			},
+		],
+		clue: "Ask whether the body is a gift or a punishment.",
 		hints: [
 			"It is named after a man who lived three centuries before the council that condemned him.",
 			"It was popular among some monks in Palestine.",
@@ -297,6 +420,20 @@ export const HERESIES: Heresy[] = [
 			"The Holy Spirit is a servant of God, created before the angels and greater than they are.",
 			"The Son may be honoured with the Father, but the Holy Spirit is not God and must not be worshipped with them.",
 		],
+		correction:
+			"The Holy Spirit is Lord and Giver of life, worshipped together with the Father and the Son.",
+		distractors: [
+			{
+				text: "The Holy Spirit is another name for the Father.",
+				heresy: "Sabellianism",
+			},
+			{
+				text: "The Holy Spirit is a third God beside the Father and the Son.",
+				heresy: "Tritheism",
+			},
+			{ text: "The Holy Spirit is God’s power, but not a person." },
+		],
+		clue: "Remember how the Creed speaks of the Holy Spirit.",
 		hints: [
 			"It troubled the Church in the second half of the fourth century.",
 			"It concerns the third person of the Trinity.",

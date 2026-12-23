@@ -1,26 +1,39 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 import { filterNames } from "./heresies";
+import { Judgement, preloadJudgement } from "./judgement";
 import { Divider, Headpiece, Sign } from "./ornament";
 import {
-	GUESSES,
-	PASS,
-	QUESTIONS,
 	guess,
+	guessesAllowed,
+	hintsFor,
 	isCorrect,
 	isDone,
+	MODE_TITLES,
 	newQuiz,
+	PASS,
+	QUESTIONS,
+	RULES,
 	score,
+	timeOut,
+	type Kind,
+	type Mode,
 	type Question,
 	type Quiz,
 } from "./quiz";
+import { loadTimer, timeLimit } from "./settings";
 
 const ORDINALS = ["first", "second", "third", "fourth", "fifth"];
 
-export function QuizPage() {
-	const [quiz, setQuiz] = useState(newQuiz);
+export function QuizPage({ kind, mode }: { kind: Kind; mode: Mode }) {
+	const [quiz, setQuiz] = useState(() => newQuiz(kind, mode));
 	const main = useRef<HTMLElement>(null);
+
+	useEffect(() => {
+		if (mode === "heart") preloadJudgement();
+	}, [mode]);
+
 	const question = quiz.questions[quiz.current];
-	const done = question !== undefined && isDone(question);
+	const done = question !== undefined && isDone(quiz, question);
 
 	// Each question, answer and result replaces the page, so move focus and scroll to its heading.
 	useEffect(() => {
@@ -28,13 +41,21 @@ export function QuizPage() {
 		scrollTo(0, 0);
 	}, [quiz.current, done]);
 
+	if (!question)
+		return (
+			<Results
+				quiz={quiz}
+				onRestart={() => setQuiz(newQuiz(kind, mode))}
+			/>
+		);
+
+	const wide = kind === "name" && !done;
 	return (
-		<main ref={main} class={question && !done ? "medium" : "narrow"}>
-			{question && <Progress quiz={quiz} />}
-			{!question ? (
-				<Results quiz={quiz} onRestart={() => setQuiz(newQuiz())} />
-			) : done ? (
+		<main ref={main} class={wide ? "medium" : "narrow"}>
+			<Progress quiz={quiz} />
+			{done ? (
 				<Answer
+					kind={kind}
 					question={question}
 					last={quiz.current === QUESTIONS - 1}
 					onNext={() =>
@@ -44,8 +65,10 @@ export function QuizPage() {
 			) : (
 				<Ask
 					key={quiz.current}
+					quiz={quiz}
 					question={question}
-					onGuess={(name) => setQuiz(guess(quiz, name))}
+					onGuess={(choice) => setQuiz((q) => guess(q, choice))}
+					onTimeOut={() => setQuiz(timeOut)}
 				/>
 			)}
 		</main>
@@ -53,6 +76,10 @@ export function QuizPage() {
 }
 
 function Progress({ quiz }: { quiz: Quiz }) {
+	const mark = (q: Question, i: number) => {
+		if (isDone(quiz, q)) return isCorrect(q) ? "right" : "wrong";
+		return i === quiz.current ? "now" : "";
+	};
 	return (
 		<div class="progress">
 			<span>
@@ -60,18 +87,7 @@ function Progress({ quiz }: { quiz: Quiz }) {
 			</span>
 			<ol aria-hidden="true">
 				{quiz.questions.map((q, i) => (
-					<li
-						key={q.statement}
-						class={
-							isDone(q)
-								? isCorrect(q)
-									? "right"
-									: "wrong"
-								: i === quiz.current
-									? "now"
-									: ""
-						}
-					/>
+					<li key={q.statement} class={mark(q, i)} />
 				))}
 			</ol>
 			<a href="#/">Quit</a>
@@ -79,46 +95,158 @@ function Progress({ quiz }: { quiz: Quiz }) {
 	);
 }
 
-function Ask({
-	question,
+function Countdown({
+	seconds,
+	onTimeOut,
+}: {
+	seconds: number;
+	onTimeOut: () => void;
+}) {
+	const [left, setLeft] = useState(seconds);
+
+	useEffect(() => {
+		// Measured against the clock, because background tabs throttle timers.
+		const end = Date.now() + seconds * 1000;
+		const interval = setInterval(() => {
+			const remaining = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+			setLeft(remaining);
+			if (remaining === 0) {
+				clearInterval(interval);
+				onTimeOut();
+			}
+		}, 200);
+		return () => clearInterval(interval);
+	}, []);
+
+	return (
+		<div class="countdown">
+			<span role="timer">
+				{left} {left === 1 ? "second" : "seconds"} left
+			</span>
+			<div aria-hidden="true">
+				<i style={{ width: `${(left / seconds) * 100}%` }} />
+			</div>
+			<span class="visually-hidden" role="status">
+				{left <= 5 && "5 seconds left"}
+			</span>
+		</div>
+	);
+}
+
+interface AskProps {
+	quiz: Quiz;
+	question: Question;
+	onGuess: (choice: string) => void;
+	onTimeOut: () => void;
+}
+
+function Ask({ quiz, question, onGuess, onTimeOut }: AskProps) {
+	const { kind, mode } = quiz;
+	const [limit] = useState(() =>
+		mode === "heart" ? timeLimit(RULES[kind].seconds, loadTimer()) : null,
+	);
+	return (
+		<>
+			{limit !== null && (
+				<Countdown seconds={limit} onTimeOut={onTimeOut} />
+			)}
+			<h1 tabIndex={-1}>{RULES[kind].prompt}</h1>
+			<blockquote>{question.statement}</blockquote>
+			<Hints quiz={quiz} question={question} />
+			{kind === "name" ? (
+				<Names guesses={question.guesses} onGuess={onGuess} />
+			) : (
+				<ul class={kind === "either" ? "options duo" : "options"}>
+					{question.options.map((option) => (
+						<li key={option}>
+							<button
+								type="button"
+								disabled={question.guesses.includes(option)}
+								onClick={() => onGuess(option)}
+							>
+								{option}
+							</button>
+						</li>
+					))}
+				</ul>
+			)}
+			{kind === "either" && mode === "hints" && (
+				<Clue text={question.heresy.clue} />
+			)}
+		</>
+	);
+}
+
+/** The heresy a wrong "Find the flaw" answer belongs to, if it has a name. */
+function heresyBehind(question: Question, option: string): string | undefined {
+	return question.heresy.distractors.find((d) => d.text === option)?.heresy;
+}
+
+function Hints({ quiz, question }: { quiz: Quiz; question: Question }) {
+	const section = useRef<HTMLElement>(null);
+	const misses = question.guesses.length;
+	const lastGuess = question.guesses.at(-1);
+	const left = guessesAllowed(quiz) - misses;
+
+	// The new hint is above the choices, so bring it into view after a miss.
+	useEffect(() => {
+		if (misses > 0) section.current?.focus();
+	}, [misses]);
+
+	if (lastGuess === undefined) return null;
+	const mistake =
+		quiz.kind === "name" ? lastGuess : heresyBehind(question, lastGuess);
+	const verdict =
+		quiz.kind === "name"
+			? `Not ${lastGuess}.`
+			: mistake
+				? `That is ${mistake}.`
+				: "Not that one.";
+	return (
+		<section
+			class="hints"
+			ref={section}
+			tabIndex={-1}
+			aria-labelledby="miss"
+		>
+			<h2 id="miss">
+				{verdict} {left} {left === 1 ? "guess" : "guesses"} left
+			</h2>
+			<ol>
+				{hintsFor(quiz.kind, question).map((hint) => (
+					<li key={hint}>{hint}</li>
+				))}
+			</ol>
+		</section>
+	);
+}
+
+function Clue({ text }: { text: string }) {
+	const [shown, setShown] = useState(false);
+	return (
+		<div class="clue" role="status">
+			{shown ? (
+				<p>{text}</p>
+			) : (
+				<button type="button" onClick={() => setShown(true)}>
+					Show a hint
+				</button>
+			)}
+		</div>
+	);
+}
+
+function Names({
+	guesses,
 	onGuess,
 }: {
-	question: Question;
+	guesses: string[];
 	onGuess: (name: string) => void;
 }) {
 	const [query, setQuery] = useState("");
 	const names = filterNames(query);
-	const misses = question.guesses.length;
-	const left = GUESSES - misses;
-	const hints = useRef<HTMLElement>(null);
-
-	// The new hint is above the list, so bring it into view after a miss.
-	useEffect(() => {
-		if (misses > 0) hints.current?.focus();
-	}, [misses]);
-
 	return (
 		<>
-			<h1 tabIndex={-1}>Which heresy is this?</h1>
-			<blockquote>{question.statement}</blockquote>
-			{misses > 0 && (
-				<section
-					class="hints"
-					ref={hints}
-					tabIndex={-1}
-					aria-labelledby="miss"
-				>
-					<h2 id="miss">
-						Not {question.guesses.at(-1)}. {left}{" "}
-						{left === 1 ? "guess" : "guesses"} left
-					</h2>
-					<ol>
-						{question.heresy.hints.slice(0, misses).map((hint) => (
-							<li key={hint}>{hint}</li>
-						))}
-					</ol>
-				</section>
-			)}
 			<label for="filter">Filter the list</label>
 			<input
 				id="filter"
@@ -135,7 +263,7 @@ function Ask({
 					<li key={name}>
 						<button
 							type="button"
-							disabled={question.guesses.includes(name)}
+							disabled={guesses.includes(name)}
 							onClick={() => {
 								setQuery("");
 								onGuess(name);
@@ -150,30 +278,68 @@ function Ask({
 	);
 }
 
+function verdictTitle(question: Question): string {
+	if (question.timedOut) return "Time is up";
+	return isCorrect(question) ? "Correct" : "Not quite";
+}
+
+function Explanation({ kind, question }: { kind: Kind; question: Question }) {
+	const { heresy, guesses, answer } = question;
+	const lastGuess = guesses.at(-1);
+	if (kind === "either" && answer === "Orthodox") {
+		return (
+			<p>
+				This is Orthodox teaching. It rules out <b>{heresy.name}</b>.
+			</p>
+		);
+	}
+	if (kind === "flaw" && lastGuess && !isCorrect(question)) {
+		const mistake = heresyBehind(question, lastGuess);
+		return (
+			<p>
+				You chose “{lastGuess}”{" "}
+				{mistake ? (
+					<>
+						That is another heresy, <b>{mistake}</b>.
+					</>
+				) : (
+					"The Church does not teach that either."
+				)}
+			</p>
+		);
+	}
+	const tries =
+		guesses.length > 1 && isCorrect(question)
+			? ` You found it on your ${ORDINALS[guesses.length - 1]} guess.`
+			: "";
+	return (
+		<p>
+			This is <b>{heresy.name}</b>.{tries}
+		</p>
+	);
+}
+
 interface AnswerProps {
+	kind: Kind;
 	question: Question;
 	last: boolean;
 	onNext: () => void;
 }
 
-function Answer({ question, last, onNext }: AnswerProps) {
-	const { heresy, guesses, statement } = question;
-	const correct = isCorrect(question);
+function Answer({ kind, question, last, onNext }: AnswerProps) {
+	const { heresy, statement, answer } = question;
+	const { by, where, year } = heresy.condemned;
 	return (
 		<>
 			<div class="verdict">
-				<Sign kind={correct ? "yes" : "no"} />
-				<h1 tabIndex={-1}>{correct ? "Correct" : "Out of guesses"}</h1>
+				<Sign kind={isCorrect(question) ? "yes" : "no"} />
+				<h1 tabIndex={-1}>{verdictTitle(question)}</h1>
 			</div>
-			<p>
-				This is <b>{heresy.name}</b>.
-				{correct &&
-					` You found it on your ${ORDINALS[guesses.length - 1]} guess.`}
-			</p>
+			<Explanation kind={kind} question={question} />
 			<div class="pair">
 				<section class="bad">
-					<h2 class="rubric">What was taught</h2>
-					<p>{statement}</p>
+					<h2 class="rubric">What {heresy.name} taught</h2>
+					<p>{answer === "Orthodox" ? heresy.claim : statement}</p>
 				</section>
 				<section>
 					<h2 class="rubric">What the Church teaches</h2>
@@ -181,8 +347,7 @@ function Answer({ question, last, onNext }: AnswerProps) {
 				</section>
 			</div>
 			<p class="muted">
-				Condemned at the {heresy.condemned.by}, {heresy.condemned.where}
-				, {heresy.condemned.year}.
+				{by}, {where}, {year}
 			</p>
 			<div class="actions">
 				<button type="button" class="primary" onClick={onNext}>
@@ -196,14 +361,24 @@ function Answer({ question, last, onNext }: AnswerProps) {
 function Results({ quiz, onRestart }: { quiz: Quiz; onRestart: () => void }) {
 	const points = score(quiz);
 	const passed = points >= PASS;
-	const missed = [
-		...new Set(
-			quiz.questions.filter((q) => !isCorrect(q)).map((q) => q.heresy),
-		),
-	];
+	const [judged, setJudged] = useState(quiz.mode === "heart" && !passed);
+
+	useEffect(() => {
+		document.querySelector("h1")?.focus({ preventScroll: true });
+		scrollTo(0, 0);
+	}, [judged]);
+
+	if (judged)
+		return <Judgement points={points} onReturn={() => setJudged(false)} />;
+
+	const missed = new Set(
+		quiz.questions.filter((q) => !isCorrect(q)).map((q) => q.heresy),
+	);
 	const summary = (
 		<>
-			<p class="kicker">Name the heresy, with hints</p>
+			<p class="kicker">
+				{RULES[quiz.kind].title}, {MODE_TITLES[quiz.mode].toLowerCase()}
+			</p>
 			<p class="score">
 				{points} of {QUESTIONS}
 			</p>
@@ -216,14 +391,14 @@ function Results({ quiz, onRestart }: { quiz: Quiz; onRestart: () => void }) {
 		</>
 	);
 	return (
-		<>
+		<main class="narrow">
 			{passed ? <Headpiece>{summary}</Headpiece> : summary}
-			{missed.length > 0 && (
+			{missed.size > 0 && (
 				<>
 					<Divider />
 					<h2>To look at again</h2>
 					<ul class="list">
-						{missed.map((h) => (
+						{[...missed].map((h) => (
 							<li key={h.id}>
 								<a href={`#/dictionary/${h.id}`}>
 									<b>{h.name}</b>
@@ -239,9 +414,9 @@ function Results({ quiz, onRestart }: { quiz: Quiz; onRestart: () => void }) {
 					{passed ? "Play again" : "Try again"}
 				</button>
 				<a class="button" href="#/">
-					Home
+					Choose another quiz
 				</a>
 			</div>
-		</>
+		</main>
 	);
 }

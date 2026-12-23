@@ -4,6 +4,7 @@ import {
 	heresyOfTheDay,
 	searchHeresies,
 	type Heresy,
+	type Period,
 } from "./heresies";
 import { Headpiece, Sign } from "./ornament";
 import { KINDS, MODES, MODE_TITLES, RULES, type Kind, type Mode } from "./quiz";
@@ -18,6 +19,13 @@ const KIND_DETAILS: Record<Kind, string> = {
 	flaw: "Choose the Orthodox answer",
 	either: "Judge one statement at a time",
 };
+
+const PERIODS: [value: Period | undefined, label: string][] = [
+	[undefined, "All"],
+	["early", "Before 325"],
+	["ecumenical", "325 to 787"],
+	["later", "After 787"],
+];
 
 function condemnation({ condemned }: Heresy): string {
 	return `${condemned.by}, ${condemned.where}, ${condemned.year}`;
@@ -90,7 +98,8 @@ export function Home() {
 
 export function Dictionary() {
 	const [query, setQuery] = useState("");
-	const found = searchHeresies(query);
+	const [period, setPeriod] = useState<Period>();
+	const found = searchHeresies(query, period);
 	return (
 		<main>
 			<h1 tabIndex={-1}>Dictionary of heresies</h1>
@@ -105,8 +114,20 @@ export function Dictionary() {
 				value={query}
 				onInput={(e) => setQuery(e.currentTarget.value)}
 			/>
+			<div class="filters" role="group" aria-label="Filter by period">
+				{PERIODS.map(([value, label]) => (
+					<button
+						key={label}
+						type="button"
+						aria-pressed={value === period}
+						onClick={() => setPeriod(value)}
+					>
+						{label}
+					</button>
+				))}
+			</div>
 			<p class="visually-hidden" role="status">
-				{query && `${found.length} found`}
+				{(query || period) && `${found.length} found`}
 			</p>
 			{found.length > 0 ? (
 				<ul class="list columns">
@@ -122,12 +143,21 @@ export function Dictionary() {
 				</ul>
 			) : (
 				<>
-					<h2>No heresy matches “{query}”</h2>
+					<h2>
+						No heresy{period && " from this period"} matches “
+						{query}”
+					</h2>
 					<p>
 						Try a shorter word, or search for the teaching instead,
 						such as “will” or “icons”.
 					</p>
-					<button type="button" onClick={() => setQuery("")}>
+					<button
+						type="button"
+						onClick={() => {
+							setQuery("");
+							setPeriod(undefined);
+						}}
+					>
 						Clear search
 					</button>
 				</>

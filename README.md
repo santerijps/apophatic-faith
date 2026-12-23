@@ -19,7 +19,7 @@ GitHub Pages.
 
 ## Content
 
-All entries and quiz statements are in `src/heresies.ts`. An entry shows an "Unreviewed draft" label
+All entries and quiz statements are in `src/entries/`, split by period. An entry shows an "Unreviewed draft" label
 until its `reviewed` field is set to `true`.
 
 The fonts in `src/fonts` are GFS Didot and Alegreya Sans, under the SIL Open Font License.

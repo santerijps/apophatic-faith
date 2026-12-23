@@ -62,3 +62,21 @@ test("named wrong answers are in the list of names and differ from the heresy it
 		}
 	}
 });
+
+test("every period has entries, and the filter combines with the search", () => {
+	const periods = ["early", "ecumenical", "later"] as const;
+	const counts = periods.map((period) => searchHeresies("", period).length);
+	expect(Math.min(...counts)).toBeGreaterThan(0);
+	expect(counts.reduce((a, b) => a + b)).toBe(HERESIES.length);
+	expect(searchHeresies("icons", "early")).toEqual([]);
+});
+
+test("no quiz answer appears under two heresies", () => {
+	const corrections = HERESIES.map((h) => h.correction);
+	const wrong = HERESIES.flatMap((h) => [
+		...h.statements,
+		...h.distractors.map((d) => d.text),
+	]);
+	expect(new Set(corrections).size).toBe(corrections.length);
+	for (const text of corrections) expect(wrong).not.toContain(text);
+});

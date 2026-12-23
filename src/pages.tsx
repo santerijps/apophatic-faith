@@ -6,6 +6,18 @@ import {
 	type Heresy,
 } from "./heresies";
 import { Headpiece, Sign } from "./ornament";
+import { KINDS, MODES, MODE_TITLES, RULES, type Kind, type Mode } from "./quiz";
+
+const MODE_DETAILS: Record<Mode, string> = {
+	hints: "More guesses, no time limit",
+	heart: "One guess, against the clock",
+};
+
+const KIND_DETAILS: Record<Kind, string> = {
+	name: "Read the teaching, pick its name",
+	flaw: "Choose the Orthodox answer",
+	either: "Judge one statement at a time",
+};
 
 function condemnation({ condemned }: Heresy): string {
 	return `${condemned.by}, ${condemned.where}, ${condemned.year}`;
@@ -17,6 +29,7 @@ function Unreviewed({ heresy }: { heresy: Heresy }) {
 
 export function Home() {
 	const heresy = heresyOfTheDay(new Date());
+	const [mode, setMode] = useState<Mode>("hints");
 	return (
 		<main class="home">
 			<Headpiece>
@@ -36,17 +49,34 @@ export function Home() {
 			</Headpiece>
 			<section>
 				<h2>Take a quiz</h2>
+				<fieldset class="modes">
+					<legend>Difficulty</legend>
+					{MODES.map((m) => (
+						<label key={m}>
+							<input
+								type="radio"
+								name="mode"
+								checked={m === mode}
+								onChange={() => setMode(m)}
+							/>
+							{MODE_TITLES[m]}
+							<small>{MODE_DETAILS[m]}</small>
+						</label>
+					))}
+				</fieldset>
 				<ul class="kinds">
-					<li>
-						<a href="#/quiz/name">
-							<Sign kind="list" />
-							<span>
-								<b>Name the heresy</b>
-								10 questions, 5 guesses each, with hints
-							</span>
-							<strong>Start</strong>
-						</a>
-					</li>
+					{KINDS.map((kind) => (
+						<li key={kind}>
+							<a href={`#/quiz/${kind}/${mode}`}>
+								<Sign kind={kind} />
+								<span>
+									<b>{RULES[kind].title}</b>
+									{KIND_DETAILS[kind]}
+								</span>
+								<strong>Start</strong>
+							</a>
+						</li>
+					))}
 				</ul>
 				<p>
 					<a href="#/dictionary">

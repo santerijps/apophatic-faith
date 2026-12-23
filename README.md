@@ -23,3 +23,7 @@ All entries and quiz statements are in `src/heresies.ts`. An entry shows an "Unr
 until its `reviewed` field is set to `true`.
 
 The fonts in `src/fonts` are GFS Didot and Alegreya Sans, under the SIL Open Font License.
+
+The icon in `src/pantocrator.webp` is the sixth-century Christ Pantocrator of St Catherine's Monastery,
+Sinai, cropped from a
+[public-domain photograph on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg).

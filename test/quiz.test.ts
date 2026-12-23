@@ -1,48 +1,113 @@
 import { expect, test } from "bun:test";
-import { ALL_NAMES } from "../src/heresies";
+import { ALL_NAMES, HERESIES } from "../src/heresies";
 import {
 	guess,
-	GUESSES,
+	hintsFor,
 	isCorrect,
 	isDone,
+	KINDS,
+	MODES,
 	newQuiz,
 	QUESTIONS,
 	score,
+	timeOut,
+	type Quiz,
 } from "../src/quiz";
+import { timeLimit } from "../src/settings";
 
-function wrongNames(answer: string): string[] {
-	return ALL_NAMES.filter((name) => name !== answer);
+function first(quiz: Quiz) {
+	return quiz.questions[0]!;
 }
 
-test("a new quiz has ten different questions", () => {
-	const statements = newQuiz().questions.map((q) => q.statement);
-	expect(statements).toHaveLength(QUESTIONS);
-	expect(new Set(statements).size).toBe(QUESTIONS);
+function wrongChoices(quiz: Quiz): string[] {
+	const { options, answer } = first(quiz);
+	return (options.length > 0 ? options : ALL_NAMES).filter(
+		(choice) => choice !== answer,
+	);
+}
+
+test("every quiz has ten different questions that can be answered", () => {
+	for (const kind of KINDS) {
+		for (const mode of MODES) {
+			for (let run = 0; run < 50; run++) {
+				const { questions } = newQuiz(kind, mode);
+				expect(new Set(questions.map((q) => q.statement)).size).toBe(
+					QUESTIONS,
+				);
+				for (const q of questions) {
+					expect(
+						q.options.length > 0 ? q.options : ALL_NAMES,
+					).toContain(q.answer);
+					expect(new Set(q.options).size).toBe(q.options.length);
+				}
+			}
+		}
+	}
+});
+
+test("orthodox or heresy is evenly split and labelled correctly", () => {
+	const corrections = HERESIES.map((h) => h.correction);
+	const { questions } = newQuiz("either", "hints");
+	expect(questions.filter((q) => q.answer === "Orthodox")).toHaveLength(
+		QUESTIONS / 2,
+	);
+	for (const q of questions) {
+		expect(corrections.includes(q.statement)).toBe(q.answer === "Orthodox");
+	}
 });
 
 test("a correct guess ends the question and scores a point", () => {
-	let quiz = newQuiz();
-	const answer = quiz.questions[0]!.heresy.name;
-	quiz = guess(quiz, wrongNames(answer)[0]!);
-	expect(isDone(quiz.questions[0]!)).toBe(false);
-	quiz = guess(quiz, answer);
-	expect(isCorrect(quiz.questions[0]!)).toBe(true);
+	let quiz = newQuiz("name", "hints");
+	quiz = guess(quiz, wrongChoices(quiz)[0]!);
+	expect(isDone(quiz, first(quiz))).toBe(false);
+	quiz = guess(quiz, first(quiz).answer);
+	expect(isCorrect(first(quiz))).toBe(true);
 	expect(score(quiz)).toBe(1);
 });
 
-test("five wrong guesses end the question without a point", () => {
-	let quiz = newQuiz();
-	const answer = quiz.questions[0]!.heresy.name;
-	for (const name of wrongNames(answer).slice(0, GUESSES))
-		quiz = guess(quiz, name);
-	expect(isDone(quiz.questions[0]!)).toBe(true);
-	expect(guess(quiz, answer)).toBe(quiz);
-	expect(score(quiz)).toBe(0);
+test("guesses run out as the spec says", () => {
+	const allowed = { name: 5, flaw: 3, either: 1 };
+	for (const kind of KINDS) {
+		for (const mode of MODES) {
+			let quiz = newQuiz(kind, mode);
+			const wrong = wrongChoices(quiz);
+			let used = 0;
+			while (!isDone(quiz, first(quiz)))
+				quiz = guess(quiz, wrong[used++]!);
+			expect(used).toBe(mode === "heart" ? 1 : allowed[kind]);
+			expect(guess(quiz, first(quiz).answer)).toBe(quiz);
+			expect(score(quiz)).toBe(0);
+		}
+	}
+});
+
+test("each miss reveals one more hint", () => {
+	for (const kind of ["name", "flaw"] as const) {
+		let quiz = newQuiz(kind, "hints");
+		const wrong = wrongChoices(quiz);
+		expect(hintsFor(kind, first(quiz))).toHaveLength(0);
+		quiz = guess(quiz, wrong[0]!);
+		expect(hintsFor(kind, first(quiz))).toHaveLength(1);
+		quiz = guess(quiz, wrong[1]!);
+		expect(hintsFor(kind, first(quiz))).toHaveLength(2);
+	}
 });
 
 test("repeating a wrong guess costs nothing", () => {
-	const quiz = newQuiz();
-	const name = wrongNames(quiz.questions[0]!.heresy.name)[0]!;
-	const once = guess(quiz, name);
-	expect(guess(once, name)).toBe(once);
+	const quiz = newQuiz("name", "hints");
+	const once = guess(quiz, wrongChoices(quiz)[0]!);
+	expect(guess(once, wrongChoices(quiz)[0]!)).toBe(once);
+});
+
+test("running out of time counts as wrong", () => {
+	const quiz = timeOut(newQuiz("flaw", "heart"));
+	expect(isDone(quiz, first(quiz))).toBe(true);
+	expect(guess(quiz, first(quiz).answer)).toBe(quiz);
+	expect(score(quiz)).toBe(0);
+});
+
+test("the timer setting changes the limit", () => {
+	expect(timeLimit(20, "normal")).toBe(20);
+	expect(timeLimit(20, "extended")).toBe(60);
+	expect(timeLimit(20, "off")).toBeNull();
 });

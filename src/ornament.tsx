@@ -30,7 +30,9 @@ export function Divider() {
 }
 
 const SIGNS = {
-	list: "M12 14h20M12 22h20M12 30h12",
+	name: "M12 14h20M12 22h20M12 30h12",
+	flaw: "M19 27a8 8 0 1 1 1 0M25 26l8 8",
+	either: "M22 11v22M12 17h20M12 17v8M32 17v8",
 	yes: "M12 23l7 7 13-16",
 	no: "M14 14l16 16M30 14L14 30",
 } as const;

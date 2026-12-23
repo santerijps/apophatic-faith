@@ -52,3 +52,13 @@ test("the heresy of the day is stable within a day and changes the next", () => 
 	expect(heresyOfTheDay(new Date(2026, 11, 23, 23, 59))).toBe(morning);
 	expect(heresyOfTheDay(new Date(2026, 11, 24))).not.toBe(morning);
 });
+
+test("named wrong answers are in the list of names and differ from the heresy itself", () => {
+	for (const h of HERESIES) {
+		for (const { heresy } of h.distractors) {
+			if (heresy === undefined) continue;
+			expect(ALL_NAMES).toContain(heresy);
+			expect(heresy).not.toBe(h.name);
+		}
+	}
+});

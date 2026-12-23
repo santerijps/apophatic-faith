@@ -12,6 +12,15 @@ export interface Distractor {
 	heresy?: string;
 }
 
+/** Copied word for word from a published translation. "…" marks words left out. */
+export interface Quote {
+	text: string;
+	author: string;
+	work: string;
+	/** Volume the translation was taken from. */
+	volume: string;
+}
+
 export interface Heresy {
 	id: string;
 	name: string;
@@ -25,6 +34,8 @@ export interface Heresy {
 	/** The false conclusions the teaching leads to if it is followed through. */
 	consequence: string;
 	orthodox: string;
+	/** A Father or council whose words answer the teaching. */
+	quote: Quote;
 	condemned: { year: string; where: string; by: string; period: Period };
 	taughtBy: string;
 	opposedBy: string;

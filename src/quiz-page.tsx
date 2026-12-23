@@ -20,6 +20,7 @@ import {
 	type Question,
 	type Quiz,
 } from "./quiz";
+import { Quotation } from "./quotation";
 import { loadTimer, timeLimit } from "./settings";
 
 const ORDINALS = ["first", "second", "third", "fourth", "fifth"];
@@ -369,6 +370,7 @@ function Answer({ kind, question, last, onNext }: AnswerProps) {
 					<p>{heresy.orthodox}</p>
 				</section>
 			</div>
+			<Quotation quote={heresy.quote} />
 			<p class="muted">
 				{by}, {where}, {year}
 			</p>

@@ -15,6 +15,12 @@ export const LATER: Heresy[] = [
 			"If grace is something created, then no one has ever met God himself, and the saints saw only a creature. Deification becomes a figure of speech, and theology becomes study about an absent God.",
 		orthodox:
 			"God’s essence cannot be known or shared in. His energies, such as grace and the light of the Transfiguration, are uncreated and are truly God. Through them we are deified.",
+		quote: {
+			text: "His operations come down to us, but His essence remains beyond our reach.",
+			author: "St Basil the Great",
+			work: "Letter 234",
+			volume: "Nicene and Post-Nicene Fathers 2.8",
+		},
 		condemned: {
 			year: "1341–1351",
 			where: "Constantinople",
@@ -68,6 +74,12 @@ export const LATER: Heresy[] = [
 			"If Satan made the world, then marriage, children, food and the body are evil, and life itself is something to regret. The sacraments must be thrown away, since they are given through his materials.",
 		orthodox:
 			"God is the only creator, and matter is his good work. The Word took flesh, and so material things such as the cross, icons and the Holy Gifts can be holy.",
+		quote: {
+			text: "Is the devil, then, evil? In so far as he was brought into existence he is not evil but good. For he was created by his Maker a bright and very brilliant angel, endowed with free-will as being rational.",
+			author: "St John of Damascus",
+			work: "Exact Exposition of the Orthodox Faith 4.20",
+			volume: "Nicene and Post-Nicene Fathers 2.9",
+		},
 		condemned: {
 			year: "1211",
 			where: "Tarnovo",
@@ -122,6 +134,12 @@ export const LATER: Heresy[] = [
 			"If the Church belongs to a nation, then strangers are not at home in it, and the Gospel becomes a part of folk culture. One city ends up with rival bishops, and the Eucharist divides people instead of uniting them.",
 		orthodox:
 			"The local Church is one in each place, for all peoples. Loving one’s nation is good, but it must not divide the Body of Christ.",
+		quote: {
+			text: "Every foreign land is to them as their native country, and every land of their birth as a land of strangers.",
+			author: "Letter to Diognetus",
+			work: "Chapter 5",
+			volume: "Ante-Nicene Fathers 1",
+		},
 		condemned: {
 			year: "1872",
 			where: "Constantinople",
@@ -171,6 +189,12 @@ export const LATER: Heresy[] = [
 			"If the Son is also a source, then the Father is no longer the one source of the Godhead. Either there are two sources, or the Father and the Son merge into one, and the Spirit appears lower than both.",
 		orthodox:
 			"The Holy Spirit proceeds eternally from the Father. He is sent into the world by the Son, and rests in the Son, but does not have his origin from him.",
+		quote: {
+			text: "And we speak likewise of the Holy Spirit as from the Father, and call Him the Spirit of the Father. And we do not speak of the Spirit as from the Son: but yet we call Him the Spirit of the Son.",
+			author: "St John of Damascus",
+			work: "Exact Exposition of the Orthodox Faith 1.8",
+			volume: "Nicene and Post-Nicene Fathers 2.9",
+		},
 		condemned: {
 			year: "879–880",
 			where: "Constantinople",
@@ -224,6 +248,12 @@ export const LATER: Heresy[] = [
 			"If the gifts are only signs, then we remember an absent Christ, and do not receive a present one. The Liturgy becomes a lesson, and the promise “he who eats my flesh has eternal life” is emptied.",
 		orthodox:
 			"By the descent of the Holy Spirit the bread and wine truly become the Body and Blood of Christ. How this happens is a mystery.",
+		quote: {
+			text: "The bread and the wine are not merely figures of the body and blood of Christ (God forbid!) but the deified body of the Lord itself.",
+			author: "St John of Damascus",
+			work: "Exact Exposition of the Orthodox Faith 4.13",
+			volume: "Nicene and Post-Nicene Fathers 2.9",
+		},
 		condemned: {
 			year: "1672",
 			where: "Jerusalem",
@@ -278,6 +308,12 @@ export const LATER: Heresy[] = [
 			"If the Father did not make this world, then he has no claim on it and no reason to save it. Water, bread, wine and the wood of the cross mean nothing, and Christ could not have taken a real body from it.",
 		orthodox:
 			"There is one God, the maker of heaven and earth. The Church honours the cross, and receives true grace in baptism and the Eucharist.",
+		quote: {
+			text: "… if there is any grace in the water, it is not of the nature of the water, but of the presence of the Spirit.",
+			author: "St Basil the Great",
+			work: "On the Holy Spirit 15",
+			volume: "Nicene and Post-Nicene Fathers 2.8",
+		},
 		condemned: {
 			year: "9th century",
 			where: "Byzantine Empire",
@@ -331,6 +367,12 @@ export const LATER: Heresy[] = [
 			"If everything is decided, then repentance, prayer and preaching change nothing. God condemns people for what they could not avoid, and one is left either in despair or in false security.",
 		orthodox:
 			"God wants everyone to be saved, and gives grace to all. We are free to accept or refuse it. He foresees what we will choose, but does not decide it for us.",
+		quote: {
+			text: "We ought to understand that while God knows all things beforehand, yet He does not predetermine all things.",
+			author: "St John of Damascus",
+			work: "Exact Exposition of the Orthodox Faith 2.30",
+			volume: "Nicene and Post-Nicene Fathers 2.9",
+		},
 		condemned: {
 			year: "1672",
 			where: "Jerusalem",

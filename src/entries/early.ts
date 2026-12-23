@@ -15,6 +15,12 @@ export const EARLY: Heresy[] = [
 			"If a man became Son of God by his virtue, then salvation is something we must earn in the same way. Christ becomes an example to imitate, and worshipping him would mean worshipping a creature.",
 		orthodox:
 			"Jesus Christ is the eternal Son of God by nature, not by adoption. We are the ones adopted, by grace, through him.",
+		quote: {
+			text: "If any assert that He was made perfect by works, or that after His Baptism, or after His Resurrection from the dead, He was counted worthy of an adoptive Sonship … let him be anathema.",
+			author: "St Gregory the Theologian",
+			work: "Letter 101, to Cledonius",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "268",
 			where: "Antioch",
@@ -66,6 +72,12 @@ export const EARLY: Heresy[] = [
 			"If the flesh of Christ was an illusion, then so were the cross and the Resurrection, and our bodies have no part in salvation. The Eucharist would be the body of no one.",
 		orthodox:
 			"The Son of God truly became man. He was truly born, truly suffered, truly died in the flesh, and truly rose in the body.",
+		quote: {
+			text: "And He suffered truly, even as also He truly raised up Himself, not, as certain unbelievers maintain, that He only seemed to suffer …",
+			author: "St Ignatius of Antioch",
+			work: "Letter to the Smyrnaeans 2",
+			volume: "Ante-Nicene Fathers 1",
+		},
 		condemned: {
 			year: "early 2nd century",
 			where: "Antioch and Asia Minor",
@@ -120,6 +132,12 @@ export const EARLY: Heresy[] = [
 			"If grace depends on the priest’s holiness, then no one can know whether he was really baptised or has ever received Communion. The Church shrinks to a small group who trust only themselves.",
 		orthodox:
 			"The sacraments are the work of God in the Church. An unworthy priest will answer for his sins, but the grace he hands on is not his own.",
+		quote: {
+			text: "For whoever be the minister by whose hands it is given, it is His baptism of whom it was said, “The same is He which baptizeth.”",
+			author: "St Augustine of Hippo",
+			work: "On Baptism, Against the Donatists 5.13",
+			volume: "Nicene and Post-Nicene Fathers 1.4",
+		},
 		condemned: {
 			year: "314",
 			where: "Arles",
@@ -172,6 +190,12 @@ export const EARLY: Heresy[] = [
 			"If Christ is only a prophet of the Law, then God has not come to us and we are still saved by our own observance. The cross becomes unnecessary, and the nations stay outside unless they first become Jews.",
 		orthodox:
 			"Christ is God incarnate, born of the Virgin. He fulfils the Law, and we are saved by grace in him and not by keeping the Law of Moses.",
+		quote: {
+			text: "… how can they be saved unless it was God who wrought out their salvation upon earth? Or how shall man pass into God, unless God has [first] passed into man?",
+			author: "St Irenaeus of Lyons",
+			work: "Against Heresies 4.33.4",
+			volume: "Ante-Nicene Fathers 1",
+		},
 		condemned: {
 			year: "2nd century",
 			where: "Palestine and Syria",
@@ -223,6 +247,12 @@ export const EARLY: Heresy[] = [
 			"If the world is a mistake, then the body, marriage and the sacraments are worthless, or nothing done in the body matters. Salvation becomes a privilege of the clever, and love of one’s neighbour loses its place.",
 		orthodox:
 			"The one God made all things, visible and invisible, and saw that they were good. Salvation is union with God in Christ, offered to everyone.",
+		quote: {
+			text: "For if the apostles had known hidden mysteries, which they were in the habit of imparting to “the perfect” apart and privily from the rest, they would have delivered them especially to those to whom they were also committing the Churches themselves.",
+			author: "St Irenaeus of Lyons",
+			work: "Against Heresies 3.3.1",
+			volume: "Ante-Nicene Fathers 1",
+		},
 		condemned: {
 			year: "2nd century",
 			where: "Rome, Lyons and Alexandria",
@@ -273,6 +303,12 @@ export const EARLY: Heresy[] = [
 			"If evil is an eternal power, then God is not almighty and may not win. If it is part of our substance, then we are not to blame for our sins, and repentance is pointless.",
 		orthodox:
 			"God alone is without beginning, and all he made is good. Evil has no nature of its own. It comes from the free will of creatures who turn away from God.",
+		quote: {
+			text: "A fearful thing is sin … an evil of a man’s own choosing, an offspring of the will.",
+			author: "St Cyril of Jerusalem",
+			work: "Catechetical Lecture 2.1",
+			volume: "Nicene and Post-Nicene Fathers 2.7",
+		},
 		condemned: {
 			year: "3rd–4th centuries",
 			where: "Persia and the Roman Empire",
@@ -326,6 +362,12 @@ export const EARLY: Heresy[] = [
 			"If the creator is not Christ’s Father, then Christ came to rescue what was never his, and the prophecies about him are false. The Church loses her Scriptures, and love is set against justice in God.",
 		orthodox:
 			"The Father of our Lord Jesus Christ is the God of Abraham and the maker of heaven and earth. The Old Testament speaks of Christ and is Holy Scripture.",
+		quote: {
+			text: "For the prophets did not announce one and another God, but one and the same; under various aspects, however, and many titles.",
+			author: "St Irenaeus of Lyons",
+			work: "Against Heresies 3.10",
+			volume: "Ante-Nicene Fathers 1",
+		},
 		condemned: {
 			year: "c. 144",
 			where: "Rome",
@@ -380,6 +422,12 @@ export const EARLY: Heresy[] = [
 			"If new prophets can complete the Gospel, then what the apostles handed down is not enough, and the faith can change with every new revelation. No one could then test the prophets, since they stand above the Church.",
 		orthodox:
 			"The faith was delivered once for all to the saints (Jude 3). The Holy Spirit lives in the Church and keeps her in that faith.",
+		quote: {
+			text: "… the doctrines or precepts of the Gospel of the New Testament, which it is impossible for one who has chosen to live according to the Gospel, either to increase or to diminish.",
+			author: "An unnamed opponent of Montanus",
+			work: "in Eusebius, Church History 5.16",
+			volume: "Nicene and Post-Nicene Fathers 2.1",
+		},
 		condemned: {
 			year: "late 2nd century",
 			where: "Asia Minor",
@@ -430,6 +478,12 @@ export const EARLY: Heresy[] = [
 			"If some sins cannot be forgiven, then the fallen are left to despair and the rest to pride. Confession loses its meaning, and Christ’s mercy is smaller than our sin.",
 		orthodox:
 			"There is no sin that cannot be forgiven when someone repents. The Church receives back the fallen through confession and penance.",
+		quote: {
+			text: "But I wonder that some are so obstinate as to think that repentance is not to be granted to the lapsed, or to suppose that pardon is to be denied to the penitent …",
+			author: "St Cyprian of Carthage",
+			work: "Letter 51, to Antonianus",
+			volume: "Ante-Nicene Fathers 5",
+		},
 		condemned: {
 			year: "251",
 			where: "Rome",
@@ -482,6 +536,12 @@ export const EARLY: Heresy[] = [
 			"If the three are one person, then the Son prayed to himself and the Father’s love for the Son is an appearance. God would not be love in himself, and we could never know who is behind the masks.",
 		orthodox:
 			"God is one in essence and three in persons. The Father, the Son and the Holy Spirit are truly distinct, and are never separated.",
+		quote: {
+			text: "… He did not say, “I and the Father am one, but are one.” For the word “are” is not said of one person, but it refers to two persons, and one power.",
+			author: "St Hippolytus of Rome",
+			work: "Against Noetus 7",
+			volume: "Ante-Nicene Fathers 5",
+		},
 		condemned: {
 			year: "c. 220",
 			where: "Rome",

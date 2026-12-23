@@ -8,6 +8,7 @@ import {
 } from "./heresies";
 import { Headpiece, Sign } from "./ornament";
 import { KINDS, MODES, MODE_TITLES, RULES, type Kind, type Mode } from "./quiz";
+import { Quotation } from "./quotation";
 
 const MODE_DETAILS: Record<Mode, string> = {
 	hints: "More guesses, no time limit",
@@ -203,6 +204,7 @@ export function Entry({ id }: { id: string }) {
 					<p>{heresy.consequence}</p>
 					<h2 class="rubric">What the Church teaches</h2>
 					<p>{heresy.orthodox}</p>
+					<Quotation quote={heresy.quote} />
 				</Headpiece>
 				<dl class="facts">
 					{facts.map(([term, value]) => (
@@ -216,6 +218,7 @@ export function Entry({ id }: { id: string }) {
 						{heresy.sources.map((source) => (
 							<dd key={source}>{source}</dd>
 						))}
+						<dd>Quote translated in {heresy.quote.volume}</dd>
 					</div>
 				</dl>
 			</div>

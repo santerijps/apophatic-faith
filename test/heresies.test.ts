@@ -91,3 +91,8 @@ test("names are matched from their beginning, and only once something is typed",
 	for (const name of ALL_NAMES)
 		expect(matchNames(name)).toContainEqual({ name });
 });
+
+test("every quote is different", () => {
+	const quotes = HERESIES.map((h) => h.quote.text);
+	expect(new Set(quotes).size).toBe(quotes.length);
+});

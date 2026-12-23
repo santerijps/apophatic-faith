@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import {
 	ALL_NAMES,
-	filterNames,
+	matchNames,
 	HERESIES,
 	heresyOfTheDay,
 	searchHeresies,
@@ -44,7 +44,6 @@ test("search matches teachings and aliases", () => {
 		"pneumatomachianism",
 	]);
 	expect(searchHeresies("papyrus")).toEqual([]);
-	expect(filterNames("monophys")).toEqual(["Eutychianism"]);
 });
 
 test("the heresy of the day is stable within a day and changes the next", () => {
@@ -79,4 +78,16 @@ test("no quiz answer appears under two heresies", () => {
 	]);
 	expect(new Set(corrections).size).toBe(corrections.length);
 	for (const text of corrections) expect(wrong).not.toContain(text);
+});
+
+test("names are matched from their beginning, and only once something is typed", () => {
+	expect(matchNames("")).toEqual([]);
+	expect(matchNames("  ")).toEqual([]);
+	expect(matchNames("ism")).toEqual([]);
+	expect(matchNames("ari")).toEqual([{ name: "Arianism" }]);
+	expect(matchNames("monophys")).toEqual([
+		{ name: "Eutychianism", alias: "Monophysitism" },
+	]);
+	for (const name of ALL_NAMES)
+		expect(matchNames(name)).toContainEqual({ name });
 });

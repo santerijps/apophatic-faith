@@ -11,6 +11,8 @@ export const EARLY: Heresy[] = [
 		taught: "Theodotus of Byzantium taught in Rome that Jesus was a man on whom divine power descended at his baptism. Paul of Samosata, bishop of Antioch, later taught that the Word dwelt in Jesus as a power, and not as a person.",
 		rejected:
 			"It makes Christ a man who rose to God, instead of God who came down to us. A man promoted to sonship cannot give others a share in the life of God.",
+		consequence:
+			"If a man became Son of God by his virtue, then salvation is something we must earn in the same way. Christ becomes an example to imitate, and worshipping him would mean worshipping a creature.",
 		orthodox:
 			"Jesus Christ is the eternal Son of God by nature, not by adoption. We are the ones adopted, by grace, through him.",
 		condemned: {
@@ -60,6 +62,8 @@ export const EARLY: Heresy[] = [
 		taught: "Some early teachers thought matter too low for God. They said that Christ’s body was an appearance, and that he did not really eat, suffer or die.",
 		rejected:
 			"The apostles saw and touched the Lord (1 John 1:1). St Ignatius, on his way to martyrdom, asked why he should be in chains if Christ suffered only in appearance.",
+		consequence:
+			"If the flesh of Christ was an illusion, then so were the cross and the Resurrection, and our bodies have no part in salvation. The Eucharist would be the body of no one.",
 		orthodox:
 			"The Son of God truly became man. He was truly born, truly suffered, truly died in the flesh, and truly rose in the body.",
 		condemned: {
@@ -112,6 +116,8 @@ export const EARLY: Heresy[] = [
 		taught: "After the persecution of Diocletian, some Christians in North Africa held that clergy who had handed over the Scriptures had lost the power to celebrate the sacraments. They set up their own bishops and rebaptised those who joined them.",
 		rejected:
 			"The Church’s holiness comes from Christ, not from the merits of her ministers. If it depended on them, no one could be sure of his own baptism.",
+		consequence:
+			"If grace depends on the priest’s holiness, then no one can know whether he was really baptised or has ever received Communion. The Church shrinks to a small group who trust only themselves.",
 		orthodox:
 			"The sacraments are the work of God in the Church. An unworthy priest will answer for his sins, but the grace he hands on is not his own.",
 		condemned: {
@@ -162,6 +168,8 @@ export const EARLY: Heresy[] = [
 		taught: "The Ebionites honoured Jesus as Messiah and prophet, but most denied his divinity and his birth from a virgin. They kept circumcision and the Law of Moses, and rejected the apostle Paul.",
 		rejected:
 			"It leaves Christ as only a teacher of the old Law. If the Law could save, Christ died for nothing (Galatians 2:21).",
+		consequence:
+			"If Christ is only a prophet of the Law, then God has not come to us and we are still saved by our own observance. The cross becomes unnecessary, and the nations stay outside unless they first become Jews.",
 		orthodox:
 			"Christ is God incarnate, born of the Virgin. He fulfils the Law, and we are saved by grace in him and not by keeping the Law of Moses.",
 		condemned: {
@@ -211,6 +219,8 @@ export const EARLY: Heresy[] = [
 		taught: "Many different schools taught that the highest God is unknown and did not make this world, which is the work of an inferior power. A few people carry a divine spark, and are saved by secret knowledge of their origin.",
 		rejected:
 			"It despises God’s creation, splits humanity into the few and the many, and replaces Christ’s cross with information. St Irenaeus answered it with the public teaching that the churches received from the apostles.",
+		consequence:
+			"If the world is a mistake, then the body, marriage and the sacraments are worthless, or nothing done in the body matters. Salvation becomes a privilege of the clever, and love of one’s neighbour loses its place.",
 		orthodox:
 			"The one God made all things, visible and invisible, and saw that they were good. Salvation is union with God in Christ, offered to everyone.",
 		condemned: {
@@ -259,6 +269,8 @@ export const EARLY: Heresy[] = [
 		taught: "Mani, a third-century prophet in Persia, combined several religions into one. He taught that Light and Darkness have fought from eternity, and that particles of light are trapped in matter and must be set free.",
 		rejected:
 			"It gives God an eternal rival and blames the body for sin. It takes away human responsibility, since evil becomes a substance in us and not something we choose.",
+		consequence:
+			"If evil is an eternal power, then God is not almighty and may not win. If it is part of our substance, then we are not to blame for our sins, and repentance is pointless.",
 		orthodox:
 			"God alone is without beginning, and all he made is good. Evil has no nature of its own. It comes from the free will of creatures who turn away from God.",
 		condemned: {
@@ -310,6 +322,8 @@ export const EARLY: Heresy[] = [
 		taught: "Marcion came to Rome around 140. He taught that the creator in the Old Testament is a just but harsh god, and that Jesus revealed another God, who is love. He accepted only an edited Gospel of Luke and ten letters of Paul.",
 		rejected:
 			"It cuts Christ off from the promises he fulfilled and from the world he came to save. The Church answered by holding fast to the whole of Scripture.",
+		consequence:
+			"If the creator is not Christ’s Father, then Christ came to rescue what was never his, and the prophecies about him are false. The Church loses her Scriptures, and love is set against justice in God.",
 		orthodox:
 			"The Father of our Lord Jesus Christ is the God of Abraham and the maker of heaven and earth. The Old Testament speaks of Christ and is Holy Scripture.",
 		condemned: {
@@ -362,6 +376,8 @@ export const EARLY: Heresy[] = [
 		taught: "Montanus, with the prophetesses Priscilla and Maximilla, spoke in ecstasy in Phrygia as the voice of the Paraclete. They announced that the heavenly Jerusalem was about to descend there, and demanded stricter fasting and no second marriages.",
 		rejected:
 			"It placed private revelations above the faith received from the apostles. The Church does not reject prophecy, but tests it by that faith.",
+		consequence:
+			"If new prophets can complete the Gospel, then what the apostles handed down is not enough, and the faith can change with every new revelation. No one could then test the prophets, since they stand above the Church.",
 		orthodox:
 			"The faith was delivered once for all to the saints (Jude 3). The Holy Spirit lives in the Church and keeps her in that faith.",
 		condemned: {
@@ -410,6 +426,8 @@ export const EARLY: Heresy[] = [
 		taught: "After the persecution of Decius, the Roman priest Novatian opposed receiving back those who had offered sacrifice to idols. He had himself made a rival bishop. His followers later refused forgiveness for all grave sins after baptism.",
 		rejected:
 			"It shuts the door that Christ left open to the repentant. The Church is a hospital for sinners, and not a gathering of people who need no healing.",
+		consequence:
+			"If some sins cannot be forgiven, then the fallen are left to despair and the rest to pride. Confession loses its meaning, and Christ’s mercy is smaller than our sin.",
 		orthodox:
 			"There is no sin that cannot be forgiven when someone repents. The Church receives back the fallen through confession and penance.",
 		condemned: {
@@ -460,6 +478,8 @@ export const EARLY: Heresy[] = [
 		taught: "Sabellius and others wanted to protect the oneness of God. They taught that God is a single person who showed himself as Father in creation, as Son in the Incarnation and as Spirit in the Church.",
 		rejected:
 			"It makes the life of Christ a kind of theatre. At his baptism the Son stands in the water, the Father speaks and the Spirit descends, all at the same time.",
+		consequence:
+			"If the three are one person, then the Son prayed to himself and the Father’s love for the Son is an appearance. God would not be love in himself, and we could never know who is behind the masks.",
 		orthodox:
 			"God is one in essence and three in persons. The Father, the Son and the Holy Spirit are truly distinct, and are never separated.",
 		condemned: {

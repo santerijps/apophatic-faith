@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "preact/hooks";
-import { filterNames } from "./heresies";
+import { matchNames } from "./heresies";
 import { Judgement, preloadJudgement } from "./judgement";
 import { Divider, Headpiece, Sign } from "./ornament";
 import {
@@ -244,37 +244,58 @@ function Names({
 	onGuess: (name: string) => void;
 }) {
 	const [query, setQuery] = useState("");
-	const names = filterNames(query);
+	const names = matchNames(query);
+	const choose = (name: string) => {
+		setQuery("");
+		onGuess(name);
+	};
 	return (
-		<>
-			<label for="filter">Filter the list</label>
+		<form
+			onSubmit={(e) => {
+				e.preventDefault();
+				const [only, ...others] = names;
+				if (only && others.length === 0 && !guesses.includes(only.name))
+					choose(only.name);
+			}}
+		>
+			<label for="heresy">Type the name of the heresy</label>
 			<input
-				id="filter"
+				id="heresy"
 				type="search"
 				autocomplete="off"
+				autocapitalize="off"
+				spellcheck={false}
 				value={query}
 				onInput={(e) => setQuery(e.currentTarget.value)}
 			/>
-			{names.length === 0 && (
-				<p role="status">No name in the list matches “{query}”.</p>
-			)}
+			<p
+				class={names.length > 0 ? "visually-hidden" : "muted"}
+				role="status"
+			>
+				{query.trim() === ""
+					? "Matching names appear as you type."
+					: names.length > 0
+						? `${names.length} matching`
+						: `No heresy begins with “${query}”.`}
+			</p>
 			<ul class="names">
-				{names.map((name) => (
+				{names.map(({ name, alias }) => (
 					<li key={name}>
 						<button
 							type="button"
 							disabled={guesses.includes(name)}
-							onClick={() => {
-								setQuery("");
-								onGuess(name);
-							}}
+							onClick={() => choose(name)}
 						>
 							{name}
+							{alias && ` (${alias})`}
 						</button>
 					</li>
 				))}
 			</ul>
-		</>
+			{guesses.length > 0 && (
+				<p class="tried">Already guessed: {guesses.join(", ")}</p>
+			)}
+		</form>
 	);
 }
 
@@ -340,6 +361,8 @@ function Answer({ kind, question, last, onNext }: AnswerProps) {
 				<section class="bad">
 					<h2 class="rubric">What {heresy.name} taught</h2>
 					<p>{answer === "Orthodox" ? heresy.claim : statement}</p>
+					<h2 class="rubric">What it leads to</h2>
+					<p>{heresy.consequence}</p>
 				</section>
 				<section>
 					<h2 class="rubric">What the Church teaches</h2>

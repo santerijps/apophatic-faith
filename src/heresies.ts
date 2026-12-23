@@ -22,6 +22,8 @@ export interface Heresy {
 	flaw: string;
 	taught: string;
 	rejected: string;
+	/** The false conclusions the teaching leads to if it is followed through. */
+	consequence: string;
 	orthodox: string;
 	condemned: { year: string; where: string; by: string; period: Period };
 	taughtBy: string;
@@ -58,12 +60,22 @@ export function searchHeresies(query: string, period?: Period): Heresy[] {
 	);
 }
 
-/** Names containing the query, also matching aliases, so "monophysitism" finds Eutychianism. */
-export function filterNames(query: string): string[] {
+export interface NameMatch {
+	name: string;
+	/** The other name that matched, when the main one did not. */
+	alias?: string;
+}
+
+/** Names that begin with the query, by name or alias. Nothing until something is typed. */
+export function matchNames(query: string): NameMatch[] {
 	const q = query.trim().toLowerCase();
-	return HERESIES.filter((h) =>
-		[h.name, ...h.aliases].some((text) => text.toLowerCase().includes(q)),
-	).map((h) => h.name);
+	if (q === "") return [];
+	const matches = (text: string) => text.toLowerCase().startsWith(q);
+	return HERESIES.flatMap(({ name, aliases }) => {
+		if (matches(name)) return [{ name }];
+		const alias = aliases.find(matches);
+		return alias ? [{ name, alias }] : [];
+	});
 }
 
 /** Everyone sees the same heresy on the same local calendar date. */

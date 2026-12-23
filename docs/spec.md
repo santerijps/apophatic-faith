@@ -1,6 +1,6 @@
 # Apophatic Faith: v1 specification
 
-Status: plan and stack confirmed 2026-12-23. Designs awaiting approval.
+Status: plan, designs and all milestones approved 2026-12-23.
 
 ## Problem
 
@@ -74,7 +74,7 @@ Bun 1.5, TypeScript, Preact, vanilla CSS. GitHub Actions checks and deploys to G
 
 1. **Playable slice:** 8 heresies covering all seven ecumenical councils, "Name the heresy" with
    hints, their dictionary entries, deployed. Done when it can be played on a phone. The owner
-   reviews these 8 before more are written.
+   reviews every entry; work continues in the meantime.
 2. **All quiz types and "Know by heart":** timer, settings, failure scene.
 3. **Full content:** 30–40 entries. Done when every entry has been reviewed.
 4. **Polish:** heresy of the day, ornament, accessibility and performance checks.

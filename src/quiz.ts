@@ -35,7 +35,7 @@ export const RULES: Record<Kind, Rules> = {
 		title: "Orthodox or heresy?",
 		prompt: "Orthodox or heresy?",
 		guesses: 1,
-		seconds: 20,
+		seconds: 30,
 	},
 };
 
@@ -104,15 +104,15 @@ function pickQuestions(kind: Kind): Question[] {
 			]),
 		}));
 	}
-	// Half the statements are Orthodox. Each correction may appear only once in a quiz.
-	const used = new Set<Heresy>();
-	const questions = picked.map((p) => {
-		const orthodox = used.size < QUESTIONS / 2 && !used.has(p.heresy);
-		if (orthodox) used.add(p.heresy);
+	// Half the statements are Orthodox.
+	const questions = picked.map(({ heresy }, i) => {
+		const orthodox = i < QUESTIONS / 2;
 		return {
-			...p,
+			heresy,
 			...fresh,
-			statement: orthodox ? p.heresy.correction : p.statement,
+			statement: orthodox
+				? heresy.reasoned.orthodox
+				: heresy.reasoned.heresy,
 			answer: orthodox ? "Orthodox" : "Heresy",
 			options: ["Orthodox", "Heresy"],
 		};

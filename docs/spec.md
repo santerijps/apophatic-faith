@@ -32,10 +32,12 @@ Each quiz has 10 questions. 7 or more correct is a pass.
 
 | Quiz type                 | With hints                        | Know by heart |
 | ------------------------- | --------------------------------- | ------------- |
-| Orthodox or heresy?       | 1 guess, hint available first     | 1 guess, 20 s |
+| Orthodox or heresy?       | 1 guess, hint available first     | 1 guess, 30 s |
 | Find the flaw (4 options) | 3 guesses, a hint after each miss | 1 guess, 20 s |
 | Name the heresy (search)  | 5 guesses, a hint after each miss | 1 guess, 40 s |
 
+- "Orthodox or heresy?" has its own statements. True and false ones both give reasons and are of similar
+  length. After a false one, the answer shows where its reasoning slips.
 - "Name the heresy" offers no list. Names that begin with what the user types appear as they type.
 - "With hints" has no time limit. Running out of time counts as a wrong answer.
 - The timer setting can extend the limits or turn them off (WCAG 2.2.1).

@@ -2,7 +2,7 @@ import { useState } from "preact/hooks";
 import { loadTimer, saveTimer, TIMERS, type Timer } from "./settings";
 
 const LABELS: Record<Timer, [title: string, detail: string]> = {
-	normal: ["Normal", "20 seconds, or 40 to name a heresy"],
+	normal: ["Normal", "20 to 40 seconds, depending on the quiz"],
 	extended: ["Extended", "Three times as long"],
 	off: ["Off", "Take as long as you need"],
 };

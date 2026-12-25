@@ -21,6 +21,16 @@ export interface Quote {
 	volume: string;
 }
 
+/** The pair of statements for "Orthodox or heresy?". Both give reasons, so that reasoning alone does not reveal the answer. */
+export interface Reasoned {
+	/** The false teaching, argued persuasively. */
+	heresy: string;
+	/** A true statement of similar length, from a similar starting point. */
+	orthodox: string;
+	/** Where the reasoning of the false one goes wrong. */
+	slip: string;
+}
+
 export interface Heresy {
 	id: string;
 	name: string;
@@ -40,10 +50,11 @@ export interface Heresy {
 	taughtBy: string;
 	opposedBy: string;
 	sources: string[];
-	/** Quiz statements. Each must point to this heresy and no other in the list of names. */
+	/** Statements for "Name the heresy" and "Find the flaw". Each must point to this heresy and no other in the list of names. */
 	statements: string[];
 	/** Orthodox answer to every statement above. Must also stand alone as a true statement. */
 	correction: string;
+	reasoned: Reasoned;
 	distractors: [Distractor, Distractor, Distractor];
 	/** Points the way without revealing whether a statement is Orthodox. */
 	clue: string;

@@ -39,6 +39,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"God’s essence is beyond us, but his grace is uncreated, and through it we truly share in him.",
+		reasoned: {
+			heresy: "God alone is uncreated, and no one has ever seen God (John 1:18). The light that the apostles saw on Mount Tabor was glorious, but it must have been something that God created for them.",
+			orthodox:
+				"No one can see or share in the essence of God. The light that the apostles saw on Mount Tabor was nevertheless uncreated. It was God’s own glory, and not something that he made.",
+			slip: "The essence of God cannot be seen, but his energies can, and they are also uncreated.",
+		},
 		distractors: [
 			{
 				text: "God’s essence can be fully understood by human reason.",
@@ -99,6 +105,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"God alone made the visible world, and Satan is a fallen creature who can make nothing.",
+		reasoned: {
+			heresy: "The world is full of disease, disaster and death, and Christ calls the devil “the ruler of this world” (John 12:31). It is not God’s work. It was made by his elder son, who rebelled against him.",
+			orthodox:
+				"Christ calls the devil “the ruler of this world” (John 12:31), but he rules as a thief does, over what is not his. He made nothing in it, and was himself created good.",
+			slip: "To rule something is not to have made it. Death came into God’s good world through sin.",
+		},
 		distractors: [
 			{
 				text: "Satan has no beginning, and is as eternal as God.",
@@ -155,6 +167,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"The Church in each place is one for all peoples, for in Christ there is neither Jew nor Greek.",
+		reasoned: {
+			heresy: "People pray best in their own language and among their own customs. Where several nations share a city, each should have its own separate Church, with a bishop only for its own people.",
+			orthodox:
+				"People may pray in their own language and keep their own customs. But where several nations share a city, they are one Church there, and nationality must not decide who belongs to it.",
+			slip: "Language and customs may differ. The Church itself is gathered by place and not by nation.",
+		},
 		distractors: [
 			{
 				text: "All local Churches must use the same language and customs.",
@@ -215,6 +233,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"The Holy Spirit proceeds eternally from the Father, who alone is the source in the Trinity.",
+		reasoned: {
+			heresy: "Christ says, “All that the Father has is mine” (John 16:15). If the Son has everything that the Father has, then the Holy Spirit must proceed eternally from him as well as from the Father.",
+			orthodox:
+				"Christ says of the Spirit, “I will send him to you” (John 16:7). He speaks of sending him into the world. In eternity the Spirit has his origin from the Father, and not from the Son.",
+			slip: "The Son has all that belongs to the divine essence. To be the source belongs to the Father as a person, just as to be begotten belongs to the Son.",
+		},
 		distractors: [
 			{
 				text: "The Holy Spirit was made by the Father through the Son.",
@@ -273,6 +297,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"The bread and wine truly become the Body and Blood of Christ.",
+		reasoned: {
+			heresy: "Christ also said “I am the door” and “I am the vine”, and we know that he spoke in images. He told us to break bread in remembrance of him, so the bread is a sign that helps us remember.",
+			orthodox:
+				"Christ told us to do this in remembrance of him (Luke 22:19). In the Eucharist we do remember him, but we also receive him, for the bread and wine truly become his Body and Blood.",
+			slip: "He did not hold up a vine and tell us to eat it. When many left him over this teaching, he did not call it an image (John 6:51–66).",
+		},
 		distractors: [
 			{
 				text: "The bread and wine become Christ’s Body only for those who believe strongly.",
@@ -332,6 +362,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"The heavenly Father made this world, and gives his grace through water, bread and wine.",
+		reasoned: {
+			heresy: "God is spirit, and must be worshipped in spirit and truth (John 4:24). This material world is not his work, and so water, bread and a wooden cross cannot bring us any closer to him.",
+			orthodox:
+				"God is spirit, and must be worshipped in spirit and truth (John 4:24). He is also the maker of water, oil, bread and wine, and so he can give us his grace through them.",
+			slip: "Worship in spirit does not exclude matter. God made it, and the Word became flesh.",
+		},
 		distractors: [
 			{
 				text: "The heavenly Father made this world, but no longer acts in it.",
@@ -389,6 +425,12 @@ export const LATER: Heresy[] = [
 		],
 		correction:
 			"God wants everyone to be saved, and each person is free to accept or refuse his grace.",
+		reasoned: {
+			heresy: "God knows everything before it happens, and nothing can defeat his will. He must therefore have decided before the ages who will be saved and who will be lost, and our choices cannot change it.",
+			orthodox:
+				"God knew before the ages who will be saved and who will be lost. It is still not he who decides that anyone will be lost, for he wants all to be saved and leaves us free to refuse him.",
+			slip: "To know something beforehand is not to cause it.",
+		},
 		distractors: [
 			{
 				text: "Each person can live without sin by willpower alone.",

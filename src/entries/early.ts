@@ -36,6 +36,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"Jesus Christ was the Son of God before all ages, and did not become so by merit.",
+		reasoned: {
+			heresy: "Christ is our example in everything. If he had been the Son of God from the beginning, his obedience would have cost him nothing. God made him his Son because he was faithful as a man.",
+			orthodox:
+				"Jesus grew in wisdom (Luke 2:52), and the Spirit came down on him at the Jordan. Neither of these made him the Son of God, for he was the Son before all ages.",
+			slip: "He did not become the Son by obeying. “Although he was a Son, he learned obedience” (Hebrews 5:8).",
+		},
 		distractors: [
 			{
 				text: "The Son was created before the ages, and later took flesh.",
@@ -96,6 +102,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"Christ took real flesh, and truly suffered, died and rose in it.",
+		reasoned: {
+			heresy: "God does not change and cannot suffer. When Christ seemed to hunger, bleed and die, this was an appearance, given to teach us how to bear our own sufferings.",
+			orthodox:
+				"The divine nature cannot suffer. The Word therefore took real flesh, which could hunger, bleed and die, and it was he himself who suffered in it.",
+			slip: "It is true that the divine nature cannot suffer. That is why he took a human nature that could.",
+		},
 		distractors: [
 			{
 				text: "Christ had real flesh, but the Word took the place of his mind.",
@@ -156,6 +168,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"Christ himself acts in the sacraments, so a priest’s sins do not make them invalid.",
+		reasoned: {
+			heresy: "No one can give what he does not have. A bishop who handed over the Scriptures to save his own life has lost the Holy Spirit, so the baptism he gives is empty and must be repeated.",
+			orthodox:
+				"A priest may be a thief or a hypocrite, and he will answer to God for it. The baptism and Communion he gives are still true, because Christ himself gives them through him.",
+			slip: "The gift belongs to Christ, not to the priest.",
+		},
 		distractors: [
 			{
 				text: "Sacraments are not needed by those who pray without ceasing.",
@@ -211,6 +229,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"Christ was born of the Virgin and fulfilled the Law, and Christians are not bound to the Law of Moses.",
+		reasoned: {
+			heresy: "Christ said that he came not to abolish the Law but to fulfil it (Matthew 5:17). He was circumcised and kept the Sabbath himself, but many who follow him do neither. They should keep the Law of Moses as he did.",
+			orthodox:
+				"Christ was circumcised and kept the Law of Moses. The Law was a guide that led to him, and he has fulfilled it, so his followers do not need to be circumcised.",
+			slip: "To fulfil the Law is to bring it to its goal. The apostles did not lay it on the Gentiles (Acts 15).",
+		},
 		distractors: [
 			{
 				text: "The Law was given by a lesser god, and the Old Testament must be rejected.",
@@ -268,6 +292,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"The one good God made the world, and Christ’s teaching is handed down openly for all.",
+		reasoned: {
+			heresy: "Christ explained his parables to his disciples in private (Mark 4:34). His deepest teaching was passed on in the same way, in secret, and the few who receive this knowledge are saved by it.",
+			orthodox:
+				"Christ explained his parables to his disciples in private (Mark 4:34). He then sent them to proclaim it all from the housetops, so no one needs secret knowledge to be saved.",
+			slip: "What he told them in private he ordered them to preach in public (Matthew 10:27).",
+		},
 		distractors: [
 			{
 				text: "Two eternal powers, Light and Darkness, made the world by their struggle.",
@@ -327,6 +357,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"God alone is eternal, all he made is good, and evil comes from the misuse of freedom.",
+		reasoned: {
+			heresy: "A good God cannot be the cause of evil, yet evil is real and powerful. It must have a source of its own, a darkness that has always existed and has always fought against the light.",
+			orthodox:
+				"A good God cannot be the cause of evil. Nor does evil have a source of its own beside him. It appears when creatures that he made good and free turn away from the good.",
+			slip: "Evil is not a thing that needs a maker. It is a good thing gone wrong.",
+		},
 		distractors: [
 			{
 				text: "God made evil together with good, so that each would have its place.",
@@ -386,6 +422,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"One God speaks in both Testaments, and he is the Father of Jesus Christ.",
+		reasoned: {
+			heresy: "Jesus tells us to love our enemies, but the God of the Old Testament sends floods, plagues and wars. A tree is known by its fruit. The Father of Jesus must be another God, unknown until he came.",
+			orthodox:
+				"The God who sent the flood and the plagues of Egypt is the same God who tells us in Christ to love our enemies. He is the Father of Jesus, and even his judgements come from love.",
+			slip: "Jesus calls the God of Abraham his Father, and takes “love your neighbour” from the Old Testament (Leviticus 19:18).",
+		},
 		distractors: [
 			{
 				text: "One God speaks in both Testaments, so Christians must keep the Law of Moses.",
@@ -443,6 +485,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"The faith was given once for all through the apostles, and the Spirit keeps the Church in it.",
+		reasoned: {
+			heresy: "Christ still had many things to say that the disciples could not yet bear, and he promised that the Spirit would guide them into all truth (John 16:12–13). New prophets have therefore been sent to complete the Gospel.",
+			orthodox:
+				"The gift of prophecy has not ceased, and saints have received visions and words from God. None of these adds to the faith, which was given once for all through the apostles.",
+			slip: "The promise was made to the apostles, and was fulfilled in them. The Spirit reminds us of what Christ said, and does not replace it (John 14:26).",
+		},
 		distractors: [
 			{
 				text: "The Spirit is a lesser servant, so his prophets may be mistaken.",
@@ -502,6 +550,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"The Church can forgive every sin of those who repent, even denial of Christ.",
+		reasoned: {
+			heresy: "Christ says that he will deny whoever denies him (Matthew 10:33), and the Church cannot overrule him. It may weep and pray with those who sacrificed to idols, but it has no power to absolve them.",
+			orthodox:
+				"Christ says that he will deny whoever denies him (Matthew 10:33). But the Church can absolve even those who sacrificed to idols, if they repent, for Christ himself restored Peter.",
+			slip: "The warning is for those who do not repent. Peter denied him three times and was forgiven.",
+		},
 		distractors: [
 			{
 				text: "Denying Christ under threat is no sin, so it needs no forgiveness.",
@@ -560,6 +614,12 @@ export const EARLY: Heresy[] = [
 		],
 		correction:
 			"Father, Son and Holy Spirit are three distinct persons of one essence.",
+		reasoned: {
+			heresy: "Christ says, “I and the Father are one”, and whoever has seen him has seen the Father (John 10:30, 14:9). Father, Son and Spirit are one and the same person, who has made himself known in three ways.",
+			orthodox:
+				"Whoever has seen Christ has seen the Father (John 14:9), for the two are one in essence. But the Father is not the Son, and it was not the Father who became man and died.",
+			slip: "They are one in essence, not one person. The Son prays to the Father, and not to himself.",
+		},
 		distractors: [
 			{
 				text: "Father, Son and Holy Spirit are three Gods who act in harmony.",

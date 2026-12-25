@@ -46,13 +46,16 @@ test("every quiz has ten different questions that can be answered", () => {
 });
 
 test("orthodox or heresy is evenly split and labelled correctly", () => {
-	const corrections = HERESIES.map((h) => h.correction);
+	const orthodox = HERESIES.map((h) => h.reasoned.orthodox);
+	const heretical = HERESIES.map((h) => h.reasoned.heresy);
 	const { questions } = newQuiz("either", "hints");
 	expect(questions.filter((q) => q.answer === "Orthodox")).toHaveLength(
 		QUESTIONS / 2,
 	);
 	for (const q of questions) {
-		expect(corrections.includes(q.statement)).toBe(q.answer === "Orthodox");
+		expect(q.answer === "Orthodox" ? orthodox : heretical).toContain(
+			q.statement,
+		);
 	}
 });
 

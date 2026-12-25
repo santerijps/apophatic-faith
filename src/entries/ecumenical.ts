@@ -40,6 +40,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"The Word took a complete human nature: body, soul and mind.",
+		reasoned: {
+			heresy: "Two complete things cannot become one. If Christ had a human mind beside the divine Word, there would be two persons in him. The Word therefore took our flesh, and is himself its mind.",
+			orthodox:
+				"Sin begins in the mind, so our mind needed healing even more than our body did. The Word therefore took a human mind as well as human flesh when he became man.",
+			slip: "A mind belongs to human nature. It is not a second person. “What is not assumed is not healed.”",
+		},
 		distractors: [
 			{
 				text: "The Word only appeared to have a human body.",
@@ -101,6 +107,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"The Son is begotten of the Father before all ages, uncreated, and of one essence with him.",
+		reasoned: {
+			heresy: "A father always exists before his son, and Christ himself says, “The Father is greater than I” (John 14:28). The Son was made before all the ages and stands above everything else, yet he had a beginning.",
+			orthodox:
+				"The Father is the source of the Son, and so Christ can say, “The Father is greater than I” (John 14:28). Yet the Son never had a beginning, and is God as fully as the Father is.",
+			slip: "Only birth in time has a before and an after. The Father was never without his Son.",
+		},
 		distractors: [
 			{
 				text: "The Father and the Son are one person under two names.",
@@ -161,6 +173,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Christ is one person in two natures, divine and human, united without confusion.",
+		reasoned: {
+			heresy: "The divine nature is infinite, and ours is very small. When the two were united in Christ, the human was taken up into the divine like a drop of honey in the sea. Since then he has had one nature.",
+			orthodox:
+				"The divine nature is infinite, and ours is very small. Even so, the human was not swallowed up when the two were united in Christ. He remains complete in both natures, and is one person.",
+			slip: "If his humanity had been swallowed up, he would no longer be man, and we would not be united to God in him.",
+		},
 		distractors: [
 			{
 				text: "Christ is two persons, one divine and one human, who act together.",
@@ -224,6 +242,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Christ may be depicted because he became truly human, and the honour shown to his icon passes to him.",
+		reasoned: {
+			heresy: "Christ is God, and God cannot be painted. An icon shows his body but not his divinity, and so it cuts him in two. We honour him better by prayer and a holy life than by painted wood.",
+			orthodox:
+				"No one can paint the divine nature. But God the Word was seen and touched as a man, so we may paint him, and when we bow before his icon the honour passes to him.",
+			slip: "An icon shows a person, not a nature. The person who was seen is God the Word.",
+		},
 		distractors: [
 			{
 				text: "Icons may be made to teach the faith, but must never be venerated.",
@@ -280,6 +304,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Christ has two natural wills, and his human will freely follows the divine.",
+		reasoned: {
+			heresy: "Christ was never divided within himself, as we are when we want two things at once. He has two complete natures, but it would be wrong to give him two wills. In him there is only the will of God.",
+			orthodox:
+				"In Gethsemane Christ prayed, “Not my will, but yours, be done” (Luke 22:42). He therefore has a human will as well as the divine will, though the two are never opposed.",
+			slip: "Two wills do not have to conflict. If he had no human will, ours would not be healed.",
+		},
 		distractors: [
 			{
 				text: "Christ has two wills because he is two persons.",
@@ -339,6 +369,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"God the Word himself was born of Mary and died on the cross in the flesh, so she is truly Mother of God.",
+		reasoned: {
+			heresy: "God has no beginning, so no woman can be his mother. Mary gave birth to the man in whom God dwelt. It is more careful, and more reverent, to call her Mother of Christ and not Mother of God.",
+			orthodox:
+				"Christ did not receive his divinity from Mary, for it has no beginning. She is called Mother of God because the child she bore is God the Word himself, and not a man in whom God dwelt.",
+			slip: "A mother gives birth to a person, not to a nature, and the person born of Mary is God.",
+		},
 		distractors: [
 			{
 				text: "Mary’s son was an ordinary man until God adopted him at his baptism.",
@@ -401,6 +437,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"God creates soul and body together, raises the dead in their bodies, and will judge them.",
+		reasoned: {
+			heresy: "God is just, yet one child is born healthy and another blind. This cannot be chance. Their souls lived before their bodies did, and each has received the life that it earned.",
+			orthodox:
+				"God is just, yet one child is born healthy and another blind. This is not a payment for an earlier life. God creates the soul together with the body, and neither exists before the other.",
+			slip: "Christ said of the man born blind, “Neither this man nor his parents sinned” (John 9:3).",
+		},
 		distractors: [
 			{
 				text: "The body was made by an evil power, and salvation is escape from it.",
@@ -462,6 +504,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"The Holy Spirit is Lord and Giver of life, worshipped together with the Father and the Son.",
+		reasoned: {
+			heresy: "The Holy Spirit is sent, and whoever is sent serves the one who sends him. He is greater than all the angels and deserves our honour, but we should keep our worship for the Father and the Son.",
+			orthodox:
+				"The Holy Spirit is sent to us, but this does not make him a servant or place him among the angels. The Son was sent as well, and we worship the Spirit together with him and the Father.",
+			slip: "The Son was sent too, and is not a creature. To lie to the Spirit is to lie to God (Acts 5:3–4).",
+		},
 		distractors: [
 			{
 				text: "The Holy Spirit is another name for the Father.",
@@ -518,6 +566,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Christ freely took a mortal body like ours, and it became incorruptible when he rose.",
+		reasoned: {
+			heresy: "Decay and death came into the world through sin, but Christ was without sin. His body was therefore incorruptible from his conception, and he felt hunger and pain only when he chose to allow it.",
+			orthodox:
+				"Christ was without sin, and death had no claim on him. He still took a body that by nature could hunger, tire and die, as ours can. It became incorruptible when he rose.",
+			slip: "He did not owe death anything, but he freely took our mortal condition and really lived in it.",
+		},
 		distractors: [
 			{
 				text: "Christ had no real body, so he could not suffer.",
@@ -574,6 +628,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"God’s essence is beyond our knowledge, and the Son shares it fully with the Father.",
+		reasoned: {
+			heresy: "We cannot worship what we do not know, and God does not hide from us. He is the one who was not begotten by anyone. Whoever understands this has understood the essence of God.",
+			orthodox:
+				"We do not worship an unknown God, for he has shown himself to us in his works. But what he is in his essence no one understands, not even the highest of the angels.",
+			slip: "We know God by what he does. “Unbegotten” says that he has no origin, and does not tell us what he is.",
+		},
 		distractors: [
 			{
 				text: "God cannot be known at all, and even his grace is something created.",
@@ -633,6 +693,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"The Son is a distinct person for ever, and his kingdom will have no end.",
+		reasoned: {
+			heresy: "St Paul says that the Son will hand over the kingdom to the Father, so that God may be all in all (1 Corinthians 15:24–28). His reign will then be complete, and the Word will return into God from whom he came.",
+			orthodox:
+				"St Paul says that the Son will hand over the kingdom to the Father (1 Corinthians 15:24). This does not mean that he will stop reigning, or that he will ever cease to be a distinct person.",
+			slip: "He presents his finished work to the Father. “Of his kingdom there will be no end” (Luke 1:33).",
+		},
 		distractors: [
 			{
 				text: "The Son is for ever, but as the first of the creatures.",
@@ -692,6 +758,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Baptism truly frees us from sin, and prayer makes its grace bear fruit.",
+		reasoned: {
+			heresy: "Even baptised people go on sinning, so there must be an evil in us that baptism does not touch. This is why St Paul says, “Pray without ceasing” (1 Thessalonians 5:17). Only such prayer can drive it out.",
+			orthodox:
+				"Even baptised people go on sinning, and must pray and struggle all their lives. This is not because baptism failed. It truly freed them, and prayer makes its grace bear fruit.",
+			slip: "Baptism frees us, but does not take away our freedom. We can still turn back to sin.",
+		},
 		distractors: [
 			{
 				text: "Baptism frees no one, since we are born with no need of healing.",
@@ -749,6 +821,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Christ has two natural energies, divine and human, and is one person in both.",
+		reasoned: {
+			heresy: "It is the person who acts, and Christ is one person. When he touched the leper and healed him, it was a single deed. He has two natures, but we should confess only one activity in him.",
+			orthodox:
+				"When Christ touched the leper and healed him, one and the same person was acting. We should still confess two activities in him, for the touch was human and the healing was divine.",
+			slip: "The person acts, but by the powers of a nature. A nature without its own activity is not real.",
+		},
 		distractors: [
 			{
 				text: "Christ has two energies because two persons act in him.",
@@ -808,6 +886,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Our nature is wounded by the fall, and our will needs God’s grace and works with it.",
+		reasoned: {
+			heresy: "God is just, and would not command what we cannot do. He tells us, “Be holy” (1 Peter 1:16). We must therefore be able to keep all his commandments by our own strength, if we truly want to.",
+			orthodox:
+				"God tells us, “Be holy” (1 Peter 1:16), and this asks for a real effort of our own. That effort is never enough by itself. From beginning to end our will needs his grace to work with it.",
+			slip: "He commands what we can do with him. “Apart from me you can do nothing” (John 15:5).",
+		},
 		distractors: [
 			{
 				text: "Our will plays no part, since God decides beforehand who is saved.",
@@ -867,6 +951,12 @@ export const ECUMENICAL: Heresy[] = [
 		],
 		correction:
 			"Father, Son and Holy Spirit are one God, sharing one undivided essence.",
+		reasoned: {
+			heresy: "Peter, James and John are all human, yet they are three men. In the same way Father, Son and Holy Spirit are all divine. Each has his own essence, and the three agree perfectly in everything.",
+			orthodox:
+				"Peter, James and John share one human nature, and we call them three men. Father, Son and Holy Spirit are not three Gods in this way, for their essence, will and work are undivided.",
+			slip: "Three men are separate, and act separately. The Trinity has one essence and one work.",
+		},
 		distractors: [
 			{
 				text: "Father, Son and Holy Spirit are one person with three names.",

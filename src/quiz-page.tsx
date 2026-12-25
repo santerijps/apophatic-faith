@@ -357,11 +357,18 @@ function Answer({ kind, question, last, onNext }: AnswerProps) {
 				<Sign kind={isCorrect(question) ? "yes" : "no"} />
 				<h1 tabIndex={-1}>{verdictTitle(question)}</h1>
 			</div>
+			{kind === "either" && <blockquote>{statement}</blockquote>}
 			<Explanation kind={kind} question={question} />
+			{answer === "Heresy" && (
+				<>
+					<h2 class="rubric">Where the reasoning slips</h2>
+					<p>{heresy.reasoned.slip}</p>
+				</>
+			)}
 			<div class="pair">
 				<section class="bad">
 					<h2 class="rubric">What {heresy.name} taught</h2>
-					<p>{answer === "Orthodox" ? heresy.claim : statement}</p>
+					<p>{kind === "either" ? heresy.claim : statement}</p>
 					<h2 class="rubric">What it leads to</h2>
 					<p>{heresy.consequence}</p>
 				</section>

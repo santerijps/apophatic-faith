@@ -9,7 +9,11 @@ import {
 
 test("ids, names and statements are unique", () => {
 	const ids = HERESIES.map((h) => h.id);
-	const statements = HERESIES.flatMap((h) => h.statements);
+	const statements = HERESIES.flatMap((h) => [
+		...h.statements,
+		h.reasoned.heresy,
+		h.reasoned.orthodox,
+	]);
 	expect(new Set(ids).size).toBe(ids.length);
 	expect(new Set(ALL_NAMES).size).toBe(ALL_NAMES.length);
 	expect(new Set(statements).size).toBe(statements.length);
@@ -90,6 +94,14 @@ test("names are matched from their beginning, and only once something is typed",
 	]);
 	for (const name of ALL_NAMES)
 		expect(matchNames(name)).toContainEqual({ name });
+});
+
+test("length does not give away whether a reasoned statement is true", () => {
+	for (const { reasoned } of HERESIES) {
+		const ratio = reasoned.heresy.length / reasoned.orthodox.length;
+		expect(ratio).toBeGreaterThan(0.7);
+		expect(ratio).toBeLessThan(1.4);
+	}
 });
 
 test("every quote is different", () => {

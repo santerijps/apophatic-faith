@@ -6,6 +6,9 @@ import { KINDS, MODES } from "./quiz";
 import { QuizPage } from "./quiz-page";
 import { SettingsPage } from "./settings-page";
 
+/** The title in index.html, which search engines show. */
+const HOME_TITLE = document.title;
+
 function currentPath(): string {
 	return location.hash.replace(/^#\/?/, "");
 }
@@ -38,7 +41,7 @@ function App() {
 		document.title =
 			path && heading
 				? `${heading.textContent} | Apophatic Faith`
-				: "Apophatic Faith";
+				: HOME_TITLE;
 		if (!firstRender.current) {
 			heading?.focus({ preventScroll: true });
 			scrollTo(0, 0);

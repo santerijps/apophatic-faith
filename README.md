@@ -30,3 +30,10 @@ Sinai, cropped from a
 
 Quotes are copied word for word from the public-domain _Ante-Nicene Fathers_ and _Nicene and
 Post-Nicene Fathers_ at [CCEL](https://www.ccel.org/fathers.html). An ellipsis marks words left out.
+
+## Search engines and AI assistants
+
+`src/index.html` holds the title, description, structured data and a summary for visitors without JavaScript.
+`public/` holds `robots.txt`, `sitemap.xml` and `llms.txt`, which the build copies into `dist/`. Update them
+when what the app does changes. Crawlers read `robots.txt` only at the root of a domain, so on
+`santerijps.github.io/<project>/` it has no effect.

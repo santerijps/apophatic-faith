@@ -63,7 +63,7 @@ export const EARLY: Heresy[] = [
 			"A bishop of Antioch, Paul of Samosata, was deposed for a form of it.",
 			"Its name comes from the idea that God took Jesus as his son, as one takes in a child.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "docetism",
@@ -129,7 +129,7 @@ export const EARLY: Heresy[] = [
 			"St Ignatius of Antioch wrote against it on his way to martyrdom.",
 			"Its name comes from the Greek word for “to seem”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "donatism",
@@ -193,7 +193,7 @@ export const EARLY: Heresy[] = [
 			"St Augustine wrote at length against it.",
 			"The Council of Arles rejected it in 314. It is named after a bishop of Carthage.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "ebionism",
@@ -256,7 +256,7 @@ export const EARLY: Heresy[] = [
 			"It kept circumcision and denied the birth of Christ from a virgin.",
 			"Its name comes from the Hebrew word for “poor”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "gnosticism",
@@ -318,7 +318,7 @@ export const EARLY: Heresy[] = [
 			"St Irenaeus of Lyons wrote five books against it.",
 			"Its name comes from the Greek word for “knowledge”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "manichaeism",
@@ -383,7 +383,7 @@ export const EARLY: Heresy[] = [
 			"St Augustine belonged to it before his conversion.",
 			"It is named after a Persian prophet of the third century.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "marcionism",
@@ -449,7 +449,7 @@ export const EARLY: Heresy[] = [
 			"Its teacher was a wealthy shipowner from Sinope on the Black Sea.",
 			"He was expelled from the Church of Rome around 144, and his gift of money was returned.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "montanism",
@@ -511,7 +511,7 @@ export const EARLY: Heresy[] = [
 			"It arose in Phrygia in the second century.",
 			"Two women, Priscilla and Maximilla, prophesied beside its founder.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "novatianism",
@@ -575,7 +575,7 @@ export const EARLY: Heresy[] = [
 			"St Cyprian of Carthage wrote against it.",
 			"It is named after a Roman priest who had himself made bishop against St Cornelius in 251.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "sabellianism",
@@ -640,6 +640,6 @@ export const EARLY: Heresy[] = [
 			"The Theophany in the Jordan shows its error.",
 			"It is named after a teacher who was expelled in Rome around 220.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 ];

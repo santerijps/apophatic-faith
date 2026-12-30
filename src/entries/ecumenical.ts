@@ -67,7 +67,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Gregory the Theologian answered it with the words “What is not assumed is not healed.”",
 			"The Second Ecumenical Council condemned it in 381. It is named after a bishop of Laodicea.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "arianism",
@@ -134,7 +134,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Athanasius the Great was exiled five times for opposing it.",
 			"The First Ecumenical Council condemned it in 325. It is named after a priest of Alexandria.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "eutychianism",
@@ -200,7 +200,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Leo the Great wrote his Tome against it.",
 			"The Fourth Ecumenical Council condemned it in 451. It is named after the head of a monastery in Constantinople.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "iconoclasm",
@@ -264,7 +264,7 @@ export const ECUMENICAL: Heresy[] = [
 			"Its final defeat in 843 is celebrated on the first Sunday of Great Lent.",
 			"The Seventh Ecumenical Council condemned it in 787. Its name means “breaking of images”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "monothelitism",
@@ -330,7 +330,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Maximus the Confessor was mutilated and exiled for opposing it.",
 			"The Sixth Ecumenical Council condemned it in 680–681. Its name comes from the Greek for “one” and “will”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "nestorianism",
@@ -396,7 +396,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Cyril of Alexandria was its chief opponent.",
 			"The Third Ecumenical Council condemned it in 431, and upheld the title Theotokos.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "origenism",
@@ -462,7 +462,7 @@ export const ECUMENICAL: Heresy[] = [
 			"Its teacher was among the most learned biblical scholars of the early Church.",
 			"The Fifth Ecumenical Council condemned it in 553. Its namesake taught in Alexandria.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "pneumatomachianism",
@@ -528,7 +528,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Basil the Great wrote a famous treatise against it.",
 			"The Second Ecumenical Council condemned it in 381. Its name means “fighting against the Spirit”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "aphthartodocetism",
@@ -587,7 +587,7 @@ export const ECUMENICAL: Heresy[] = [
 			"The emperor Justinian favoured it at the end of his life.",
 			"Julian of Halicarnassus taught it. Its name joins the Greek words for “incorruptible” and “to seem”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "eunomianism",
@@ -654,7 +654,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Basil the Great and St Gregory of Nyssa both wrote books against its teacher.",
 			"The Second Ecumenical Council condemned it in 381. It is named after a bishop of Cyzicus.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "marcellianism",
@@ -719,7 +719,7 @@ export const ECUMENICAL: Heresy[] = [
 			"A phrase in the Creed is usually explained as an answer to it.",
 			"The Second Ecumenical Council condemned it in 381. It is named after a bishop of Ancyra.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "messalianism",
@@ -782,7 +782,7 @@ export const ECUMENICAL: Heresy[] = [
 			"Its followers often refused to work.",
 			"The Third Ecumenical Council condemned it in 431. Its name is Syriac for “those who pray”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "monoenergism",
@@ -847,7 +847,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Sophronius of Jerusalem was the first to oppose it.",
 			"The Sixth Ecumenical Council condemned it in 680–681. Its name comes from the Greek for “one” and “activity”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "pelagianism",
@@ -912,7 +912,7 @@ export const ECUMENICAL: Heresy[] = [
 			"St Augustine was its best-known opponent.",
 			"A council in Carthage rejected it in 418. It is named after a British monk who lived in Rome.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "tritheism",
@@ -977,6 +977,6 @@ export const ECUMENICAL: Heresy[] = [
 			"Its best-known teacher was the Alexandrian philosopher John Philoponus.",
 			"Its name comes from the Greek words for “three” and “God”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 ];

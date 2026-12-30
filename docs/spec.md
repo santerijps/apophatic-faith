@@ -80,5 +80,5 @@ Bun 1.5, TypeScript, Preact, vanilla CSS. GitHub Actions checks and deploys to G
    reviews every entry; work continues in the meantime.
 2. **All quiz types and "Know by heart":** timer, settings, failure scene.
 3. **Full content:** 30–40 entries. Done when every entry has been reviewed. 32 are written; the
-   owner's review is still open.
+   owner approved them all on 2026-12-30.
 4. **Polish:** heresy of the day, ornament, accessibility and performance checks.

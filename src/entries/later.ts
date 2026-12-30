@@ -65,7 +65,7 @@ export const LATER: Heresy[] = [
 			"St Gregory Palamas answered it. The Church celebrates him on the second Sunday of Great Lent.",
 			"Councils in Constantinople rejected it between 1341 and 1351. It is named after a monk from Calabria.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "bogomilism",
@@ -131,7 +131,7 @@ export const LATER: Heresy[] = [
 			"One of its leaders, Basil, was tried in Constantinople under Alexios I Komnenos.",
 			"It began in Bulgaria in the tenth century, and is named after a priest there.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "ethnophyletism",
@@ -192,7 +192,7 @@ export const LATER: Heresy[] = [
 			"The occasion was the creation of the Bulgarian Exarchate.",
 			"A council in Constantinople condemned it in 1872. Its name joins the Greek words for “nation” and “tribe”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "filioque",
@@ -257,7 +257,7 @@ export const LATER: Heresy[] = [
 			"St Photius the Great wrote against it.",
 			"It is a Latin word added to the Creed, meaning “and the Son”.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "memorialism",
@@ -323,7 +323,7 @@ export const LATER: Heresy[] = [
 			"The Confession of Dositheus rejects it.",
 			"The Council of Jerusalem rejected it in 1672. Its name comes from the word for remembrance.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "paulicianism",
@@ -388,7 +388,7 @@ export const LATER: Heresy[] = [
 			"It began in Armenia in the seventh century, and had its fortress at Tephrike.",
 			"Its name is linked with the apostle who wrote to the Romans.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 	{
 		id: "predestinarianism",
@@ -449,6 +449,6 @@ export const LATER: Heresy[] = [
 			"A confession attributed to Patriarch Cyril Lucaris contained it.",
 			"The Council of Jerusalem rejected it in 1672. Its name speaks of a destiny fixed beforehand.",
 		],
-		reviewed: false,
+		reviewed: true,
 	},
 ];
